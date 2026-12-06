@@ -1,0 +1,5 @@
+Asset,Expected_Test_Dates,EGARCH_Output_Dates,Missing_Dates,Extra_Dates,Dates_Aligned
+BTC,721,721,0,0,True
+ETH,581,581,0,0,True
+BNB,581,581,0,0,True
+XRP,581,581,0,0,True

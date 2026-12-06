@@ -1,0 +1,2465 @@
+Asset,Date,Training_Observations,Scheduled_Refit,Convergence_Flag,Refit_Status,Forecast_Status,Convergence_Message
+BTC,2023-12-17,2881,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2023-12-18,2882,False,,Parameters reused,Successful,
+BTC,2023-12-19,2883,False,,Parameters reused,Successful,
+BTC,2023-12-20,2884,False,,Parameters reused,Successful,
+BTC,2023-12-21,2885,False,,Parameters reused,Successful,
+BTC,2023-12-22,2886,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2023-12-23,2887,False,,Parameters reused,Successful,
+BTC,2023-12-24,2888,False,,Parameters reused,Successful,
+BTC,2023-12-25,2889,False,,Parameters reused,Successful,
+BTC,2023-12-26,2890,False,,Parameters reused,Successful,
+BTC,2023-12-27,2891,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2023-12-28,2892,False,,Parameters reused,Successful,
+BTC,2023-12-29,2893,False,,Parameters reused,Successful,
+BTC,2023-12-30,2894,False,,Parameters reused,Successful,
+BTC,2023-12-31,2895,False,,Parameters reused,Successful,
+BTC,2024-01-01,2896,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-01-02,2897,False,,Parameters reused,Successful,
+BTC,2024-01-03,2898,False,,Parameters reused,Successful,
+BTC,2024-01-04,2899,False,,Parameters reused,Successful,
+BTC,2024-01-05,2900,False,,Parameters reused,Successful,
+BTC,2024-01-06,2901,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-01-07,2902,False,,Parameters reused,Successful,
+BTC,2024-01-08,2903,False,,Parameters reused,Successful,
+BTC,2024-01-09,2904,False,,Parameters reused,Successful,
+BTC,2024-01-10,2905,False,,Parameters reused,Successful,
+BTC,2024-01-11,2906,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-01-12,2907,False,,Parameters reused,Successful,
+BTC,2024-01-13,2908,False,,Parameters reused,Successful,
+BTC,2024-01-14,2909,False,,Parameters reused,Successful,
+BTC,2024-01-15,2910,False,,Parameters reused,Successful,
+BTC,2024-01-16,2911,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-01-17,2912,False,,Parameters reused,Successful,
+BTC,2024-01-18,2913,False,,Parameters reused,Successful,
+BTC,2024-01-19,2914,False,,Parameters reused,Successful,
+BTC,2024-01-20,2915,False,,Parameters reused,Successful,
+BTC,2024-01-21,2916,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-01-22,2917,False,,Parameters reused,Successful,
+BTC,2024-01-23,2918,False,,Parameters reused,Successful,
+BTC,2024-01-24,2919,False,,Parameters reused,Successful,
+BTC,2024-01-25,2920,False,,Parameters reused,Successful,
+BTC,2024-01-26,2921,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-01-27,2922,False,,Parameters reused,Successful,
+BTC,2024-01-28,2923,False,,Parameters reused,Successful,
+BTC,2024-01-29,2924,False,,Parameters reused,Successful,
+BTC,2024-01-30,2925,False,,Parameters reused,Successful,
+BTC,2024-01-31,2926,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-02-01,2927,False,,Parameters reused,Successful,
+BTC,2024-02-02,2928,False,,Parameters reused,Successful,
+BTC,2024-02-03,2929,False,,Parameters reused,Successful,
+BTC,2024-02-04,2930,False,,Parameters reused,Successful,
+BTC,2024-02-05,2931,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-02-06,2932,False,,Parameters reused,Successful,
+BTC,2024-02-07,2933,False,,Parameters reused,Successful,
+BTC,2024-02-08,2934,False,,Parameters reused,Successful,
+BTC,2024-02-09,2935,False,,Parameters reused,Successful,
+BTC,2024-02-10,2936,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-02-11,2937,False,,Parameters reused,Successful,
+BTC,2024-02-12,2938,False,,Parameters reused,Successful,
+BTC,2024-02-13,2939,False,,Parameters reused,Successful,
+BTC,2024-02-14,2940,False,,Parameters reused,Successful,
+BTC,2024-02-15,2941,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-02-16,2942,False,,Parameters reused,Successful,
+BTC,2024-02-17,2943,False,,Parameters reused,Successful,
+BTC,2024-02-18,2944,False,,Parameters reused,Successful,
+BTC,2024-02-19,2945,False,,Parameters reused,Successful,
+BTC,2024-02-20,2946,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-02-21,2947,False,,Parameters reused,Successful,
+BTC,2024-02-22,2948,False,,Parameters reused,Successful,
+BTC,2024-02-23,2949,False,,Parameters reused,Successful,
+BTC,2024-02-24,2950,False,,Parameters reused,Successful,
+BTC,2024-02-25,2951,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-02-26,2952,False,,Parameters reused,Successful,
+BTC,2024-02-27,2953,False,,Parameters reused,Successful,
+BTC,2024-02-28,2954,False,,Parameters reused,Successful,
+BTC,2024-02-29,2955,False,,Parameters reused,Successful,
+BTC,2024-03-01,2956,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-03-02,2957,False,,Parameters reused,Successful,
+BTC,2024-03-03,2958,False,,Parameters reused,Successful,
+BTC,2024-03-04,2959,False,,Parameters reused,Successful,
+BTC,2024-03-05,2960,False,,Parameters reused,Successful,
+BTC,2024-03-06,2961,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-03-07,2962,False,,Parameters reused,Successful,
+BTC,2024-03-08,2963,False,,Parameters reused,Successful,
+BTC,2024-03-09,2964,False,,Parameters reused,Successful,
+BTC,2024-03-10,2965,False,,Parameters reused,Successful,
+BTC,2024-03-11,2966,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-03-12,2967,False,,Parameters reused,Successful,
+BTC,2024-03-13,2968,False,,Parameters reused,Successful,
+BTC,2024-03-14,2969,False,,Parameters reused,Successful,
+BTC,2024-03-15,2970,False,,Parameters reused,Successful,
+BTC,2024-03-16,2971,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-03-17,2972,False,,Parameters reused,Successful,
+BTC,2024-03-18,2973,False,,Parameters reused,Successful,
+BTC,2024-03-19,2974,False,,Parameters reused,Successful,
+BTC,2024-03-20,2975,False,,Parameters reused,Successful,
+BTC,2024-03-21,2976,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-03-22,2977,False,,Parameters reused,Successful,
+BTC,2024-03-23,2978,False,,Parameters reused,Successful,
+BTC,2024-03-24,2979,False,,Parameters reused,Successful,
+BTC,2024-03-25,2980,False,,Parameters reused,Successful,
+BTC,2024-03-26,2981,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-03-27,2982,False,,Parameters reused,Successful,
+BTC,2024-03-28,2983,False,,Parameters reused,Successful,
+BTC,2024-03-29,2984,False,,Parameters reused,Successful,
+BTC,2024-03-30,2985,False,,Parameters reused,Successful,
+BTC,2024-03-31,2986,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-04-01,2987,False,,Parameters reused,Successful,
+BTC,2024-04-02,2988,False,,Parameters reused,Successful,
+BTC,2024-04-03,2989,False,,Parameters reused,Successful,
+BTC,2024-04-04,2990,False,,Parameters reused,Successful,
+BTC,2024-04-05,2991,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-04-06,2992,False,,Parameters reused,Successful,
+BTC,2024-04-07,2993,False,,Parameters reused,Successful,
+BTC,2024-04-08,2994,False,,Parameters reused,Successful,
+BTC,2024-04-09,2995,False,,Parameters reused,Successful,
+BTC,2024-04-10,2996,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-04-11,2997,False,,Parameters reused,Successful,
+BTC,2024-04-12,2998,False,,Parameters reused,Successful,
+BTC,2024-04-13,2999,False,,Parameters reused,Successful,
+BTC,2024-04-14,3000,False,,Parameters reused,Successful,
+BTC,2024-04-15,3001,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-04-16,3002,False,,Parameters reused,Successful,
+BTC,2024-04-17,3003,False,,Parameters reused,Successful,
+BTC,2024-04-18,3004,False,,Parameters reused,Successful,
+BTC,2024-04-19,3005,False,,Parameters reused,Successful,
+BTC,2024-04-20,3006,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-04-21,3007,False,,Parameters reused,Successful,
+BTC,2024-04-22,3008,False,,Parameters reused,Successful,
+BTC,2024-04-23,3009,False,,Parameters reused,Successful,
+BTC,2024-04-24,3010,False,,Parameters reused,Successful,
+BTC,2024-04-25,3011,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-04-26,3012,False,,Parameters reused,Successful,
+BTC,2024-04-27,3013,False,,Parameters reused,Successful,
+BTC,2024-04-28,3014,False,,Parameters reused,Successful,
+BTC,2024-04-29,3015,False,,Parameters reused,Successful,
+BTC,2024-04-30,3016,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-05-01,3017,False,,Parameters reused,Successful,
+BTC,2024-05-02,3018,False,,Parameters reused,Successful,
+BTC,2024-05-03,3019,False,,Parameters reused,Successful,
+BTC,2024-05-04,3020,False,,Parameters reused,Successful,
+BTC,2024-05-05,3021,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-05-06,3022,False,,Parameters reused,Successful,
+BTC,2024-05-07,3023,False,,Parameters reused,Successful,
+BTC,2024-05-08,3024,False,,Parameters reused,Successful,
+BTC,2024-05-09,3025,False,,Parameters reused,Successful,
+BTC,2024-05-10,3026,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-05-11,3027,False,,Parameters reused,Successful,
+BTC,2024-05-12,3028,False,,Parameters reused,Successful,
+BTC,2024-05-13,3029,False,,Parameters reused,Successful,
+BTC,2024-05-14,3030,False,,Parameters reused,Successful,
+BTC,2024-05-15,3031,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-05-16,3032,False,,Parameters reused,Successful,
+BTC,2024-05-17,3033,False,,Parameters reused,Successful,
+BTC,2024-05-18,3034,False,,Parameters reused,Successful,
+BTC,2024-05-19,3035,False,,Parameters reused,Successful,
+BTC,2024-05-20,3036,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-05-21,3037,False,,Parameters reused,Successful,
+BTC,2024-05-22,3038,False,,Parameters reused,Successful,
+BTC,2024-05-23,3039,False,,Parameters reused,Successful,
+BTC,2024-05-24,3040,False,,Parameters reused,Successful,
+BTC,2024-05-25,3041,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-05-26,3042,False,,Parameters reused,Successful,
+BTC,2024-05-27,3043,False,,Parameters reused,Successful,
+BTC,2024-05-28,3044,False,,Parameters reused,Successful,
+BTC,2024-05-29,3045,False,,Parameters reused,Successful,
+BTC,2024-05-30,3046,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-05-31,3047,False,,Parameters reused,Successful,
+BTC,2024-06-01,3048,False,,Parameters reused,Successful,
+BTC,2024-06-02,3049,False,,Parameters reused,Successful,
+BTC,2024-06-03,3050,False,,Parameters reused,Successful,
+BTC,2024-06-04,3051,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-06-05,3052,False,,Parameters reused,Successful,
+BTC,2024-06-06,3053,False,,Parameters reused,Successful,
+BTC,2024-06-07,3054,False,,Parameters reused,Successful,
+BTC,2024-06-08,3055,False,,Parameters reused,Successful,
+BTC,2024-06-09,3056,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-06-10,3057,False,,Parameters reused,Successful,
+BTC,2024-06-11,3058,False,,Parameters reused,Successful,
+BTC,2024-06-12,3059,False,,Parameters reused,Successful,
+BTC,2024-06-13,3060,False,,Parameters reused,Successful,
+BTC,2024-06-14,3061,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-06-15,3062,False,,Parameters reused,Successful,
+BTC,2024-06-16,3063,False,,Parameters reused,Successful,
+BTC,2024-06-17,3064,False,,Parameters reused,Successful,
+BTC,2024-06-18,3065,False,,Parameters reused,Successful,
+BTC,2024-06-19,3066,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-06-20,3067,False,,Parameters reused,Successful,
+BTC,2024-06-21,3068,False,,Parameters reused,Successful,
+BTC,2024-06-22,3069,False,,Parameters reused,Successful,
+BTC,2024-06-23,3070,False,,Parameters reused,Successful,
+BTC,2024-06-24,3071,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-06-25,3072,False,,Parameters reused,Successful,
+BTC,2024-06-26,3073,False,,Parameters reused,Successful,
+BTC,2024-06-27,3074,False,,Parameters reused,Successful,
+BTC,2024-06-28,3075,False,,Parameters reused,Successful,
+BTC,2024-06-29,3076,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-06-30,3077,False,,Parameters reused,Successful,
+BTC,2024-07-01,3078,False,,Parameters reused,Successful,
+BTC,2024-07-02,3079,False,,Parameters reused,Successful,
+BTC,2024-07-03,3080,False,,Parameters reused,Successful,
+BTC,2024-07-04,3081,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-07-05,3082,False,,Parameters reused,Successful,
+BTC,2024-07-06,3083,False,,Parameters reused,Successful,
+BTC,2024-07-07,3084,False,,Parameters reused,Successful,
+BTC,2024-07-08,3085,False,,Parameters reused,Successful,
+BTC,2024-07-09,3086,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-07-10,3087,False,,Parameters reused,Successful,
+BTC,2024-07-11,3088,False,,Parameters reused,Successful,
+BTC,2024-07-12,3089,False,,Parameters reused,Successful,
+BTC,2024-07-13,3090,False,,Parameters reused,Successful,
+BTC,2024-07-14,3091,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-07-15,3092,False,,Parameters reused,Successful,
+BTC,2024-07-16,3093,False,,Parameters reused,Successful,
+BTC,2024-07-17,3094,False,,Parameters reused,Successful,
+BTC,2024-07-18,3095,False,,Parameters reused,Successful,
+BTC,2024-07-19,3096,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-07-20,3097,False,,Parameters reused,Successful,
+BTC,2024-07-21,3098,False,,Parameters reused,Successful,
+BTC,2024-07-22,3099,False,,Parameters reused,Successful,
+BTC,2024-07-23,3100,False,,Parameters reused,Successful,
+BTC,2024-07-24,3101,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-07-25,3102,False,,Parameters reused,Successful,
+BTC,2024-07-26,3103,False,,Parameters reused,Successful,
+BTC,2024-07-27,3104,False,,Parameters reused,Successful,
+BTC,2024-07-28,3105,False,,Parameters reused,Successful,
+BTC,2024-07-29,3106,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-07-30,3107,False,,Parameters reused,Successful,
+BTC,2024-07-31,3108,False,,Parameters reused,Successful,
+BTC,2024-08-01,3109,False,,Parameters reused,Successful,
+BTC,2024-08-02,3110,False,,Parameters reused,Successful,
+BTC,2024-08-03,3111,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-08-04,3112,False,,Parameters reused,Successful,
+BTC,2024-08-05,3113,False,,Parameters reused,Successful,
+BTC,2024-08-06,3114,False,,Parameters reused,Successful,
+BTC,2024-08-07,3115,False,,Parameters reused,Successful,
+BTC,2024-08-08,3116,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-08-09,3117,False,,Parameters reused,Successful,
+BTC,2024-08-10,3118,False,,Parameters reused,Successful,
+BTC,2024-08-11,3119,False,,Parameters reused,Successful,
+BTC,2024-08-12,3120,False,,Parameters reused,Successful,
+BTC,2024-08-13,3121,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-08-14,3122,False,,Parameters reused,Successful,
+BTC,2024-08-15,3123,False,,Parameters reused,Successful,
+BTC,2024-08-16,3124,False,,Parameters reused,Successful,
+BTC,2024-08-17,3125,False,,Parameters reused,Successful,
+BTC,2024-08-18,3126,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-08-19,3127,False,,Parameters reused,Successful,
+BTC,2024-08-20,3128,False,,Parameters reused,Successful,
+BTC,2024-08-21,3129,False,,Parameters reused,Successful,
+BTC,2024-08-22,3130,False,,Parameters reused,Successful,
+BTC,2024-08-23,3131,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-08-24,3132,False,,Parameters reused,Successful,
+BTC,2024-08-25,3133,False,,Parameters reused,Successful,
+BTC,2024-08-26,3134,False,,Parameters reused,Successful,
+BTC,2024-08-27,3135,False,,Parameters reused,Successful,
+BTC,2024-08-28,3136,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-08-29,3137,False,,Parameters reused,Successful,
+BTC,2024-08-30,3138,False,,Parameters reused,Successful,
+BTC,2024-08-31,3139,False,,Parameters reused,Successful,
+BTC,2024-09-01,3140,False,,Parameters reused,Successful,
+BTC,2024-09-02,3141,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-09-03,3142,False,,Parameters reused,Successful,
+BTC,2024-09-04,3143,False,,Parameters reused,Successful,
+BTC,2024-09-05,3144,False,,Parameters reused,Successful,
+BTC,2024-09-06,3145,False,,Parameters reused,Successful,
+BTC,2024-09-07,3146,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-09-08,3147,False,,Parameters reused,Successful,
+BTC,2024-09-09,3148,False,,Parameters reused,Successful,
+BTC,2024-09-10,3149,False,,Parameters reused,Successful,
+BTC,2024-09-11,3150,False,,Parameters reused,Successful,
+BTC,2024-09-12,3151,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-09-13,3152,False,,Parameters reused,Successful,
+BTC,2024-09-14,3153,False,,Parameters reused,Successful,
+BTC,2024-09-15,3154,False,,Parameters reused,Successful,
+BTC,2024-09-16,3155,False,,Parameters reused,Successful,
+BTC,2024-09-17,3156,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-09-18,3157,False,,Parameters reused,Successful,
+BTC,2024-09-19,3158,False,,Parameters reused,Successful,
+BTC,2024-09-20,3159,False,,Parameters reused,Successful,
+BTC,2024-09-21,3160,False,,Parameters reused,Successful,
+BTC,2024-09-22,3161,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-09-23,3162,False,,Parameters reused,Successful,
+BTC,2024-09-24,3163,False,,Parameters reused,Successful,
+BTC,2024-09-25,3164,False,,Parameters reused,Successful,
+BTC,2024-09-26,3165,False,,Parameters reused,Successful,
+BTC,2024-09-27,3166,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-09-28,3167,False,,Parameters reused,Successful,
+BTC,2024-09-29,3168,False,,Parameters reused,Successful,
+BTC,2024-09-30,3169,False,,Parameters reused,Successful,
+BTC,2024-10-01,3170,False,,Parameters reused,Successful,
+BTC,2024-10-02,3171,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-10-03,3172,False,,Parameters reused,Successful,
+BTC,2024-10-04,3173,False,,Parameters reused,Successful,
+BTC,2024-10-05,3174,False,,Parameters reused,Successful,
+BTC,2024-10-06,3175,False,,Parameters reused,Successful,
+BTC,2024-10-07,3176,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-10-08,3177,False,,Parameters reused,Successful,
+BTC,2024-10-09,3178,False,,Parameters reused,Successful,
+BTC,2024-10-10,3179,False,,Parameters reused,Successful,
+BTC,2024-10-11,3180,False,,Parameters reused,Successful,
+BTC,2024-10-12,3181,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-10-13,3182,False,,Parameters reused,Successful,
+BTC,2024-10-14,3183,False,,Parameters reused,Successful,
+BTC,2024-10-15,3184,False,,Parameters reused,Successful,
+BTC,2024-10-16,3185,False,,Parameters reused,Successful,
+BTC,2024-10-17,3186,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-10-18,3187,False,,Parameters reused,Successful,
+BTC,2024-10-19,3188,False,,Parameters reused,Successful,
+BTC,2024-10-20,3189,False,,Parameters reused,Successful,
+BTC,2024-10-21,3190,False,,Parameters reused,Successful,
+BTC,2024-10-22,3191,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-10-23,3192,False,,Parameters reused,Successful,
+BTC,2024-10-24,3193,False,,Parameters reused,Successful,
+BTC,2024-10-25,3194,False,,Parameters reused,Successful,
+BTC,2024-10-26,3195,False,,Parameters reused,Successful,
+BTC,2024-10-27,3196,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-10-28,3197,False,,Parameters reused,Successful,
+BTC,2024-10-29,3198,False,,Parameters reused,Successful,
+BTC,2024-10-30,3199,False,,Parameters reused,Successful,
+BTC,2024-10-31,3200,False,,Parameters reused,Successful,
+BTC,2024-11-01,3201,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-11-02,3202,False,,Parameters reused,Successful,
+BTC,2024-11-03,3203,False,,Parameters reused,Successful,
+BTC,2024-11-04,3204,False,,Parameters reused,Successful,
+BTC,2024-11-05,3205,False,,Parameters reused,Successful,
+BTC,2024-11-06,3206,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-11-07,3207,False,,Parameters reused,Successful,
+BTC,2024-11-08,3208,False,,Parameters reused,Successful,
+BTC,2024-11-09,3209,False,,Parameters reused,Successful,
+BTC,2024-11-10,3210,False,,Parameters reused,Successful,
+BTC,2024-11-11,3211,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-11-12,3212,False,,Parameters reused,Successful,
+BTC,2024-11-13,3213,False,,Parameters reused,Successful,
+BTC,2024-11-14,3214,False,,Parameters reused,Successful,
+BTC,2024-11-15,3215,False,,Parameters reused,Successful,
+BTC,2024-11-16,3216,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-11-17,3217,False,,Parameters reused,Successful,
+BTC,2024-11-18,3218,False,,Parameters reused,Successful,
+BTC,2024-11-19,3219,False,,Parameters reused,Successful,
+BTC,2024-11-20,3220,False,,Parameters reused,Successful,
+BTC,2024-11-21,3221,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-11-22,3222,False,,Parameters reused,Successful,
+BTC,2024-11-23,3223,False,,Parameters reused,Successful,
+BTC,2024-11-24,3224,False,,Parameters reused,Successful,
+BTC,2024-11-25,3225,False,,Parameters reused,Successful,
+BTC,2024-11-26,3226,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-11-27,3227,False,,Parameters reused,Successful,
+BTC,2024-11-28,3228,False,,Parameters reused,Successful,
+BTC,2024-11-29,3229,False,,Parameters reused,Successful,
+BTC,2024-11-30,3230,False,,Parameters reused,Successful,
+BTC,2024-12-01,3231,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-12-02,3232,False,,Parameters reused,Successful,
+BTC,2024-12-03,3233,False,,Parameters reused,Successful,
+BTC,2024-12-04,3234,False,,Parameters reused,Successful,
+BTC,2024-12-05,3235,False,,Parameters reused,Successful,
+BTC,2024-12-06,3236,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-12-07,3237,False,,Parameters reused,Successful,
+BTC,2024-12-08,3238,False,,Parameters reused,Successful,
+BTC,2024-12-09,3239,False,,Parameters reused,Successful,
+BTC,2024-12-10,3240,False,,Parameters reused,Successful,
+BTC,2024-12-11,3241,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-12-12,3242,False,,Parameters reused,Successful,
+BTC,2024-12-13,3243,False,,Parameters reused,Successful,
+BTC,2024-12-14,3244,False,,Parameters reused,Successful,
+BTC,2024-12-15,3245,False,,Parameters reused,Successful,
+BTC,2024-12-16,3246,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-12-17,3247,False,,Parameters reused,Successful,
+BTC,2024-12-18,3248,False,,Parameters reused,Successful,
+BTC,2024-12-19,3249,False,,Parameters reused,Successful,
+BTC,2024-12-20,3250,False,,Parameters reused,Successful,
+BTC,2024-12-21,3251,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-12-22,3252,False,,Parameters reused,Successful,
+BTC,2024-12-23,3253,False,,Parameters reused,Successful,
+BTC,2024-12-24,3254,False,,Parameters reused,Successful,
+BTC,2024-12-25,3255,False,,Parameters reused,Successful,
+BTC,2024-12-26,3256,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2024-12-27,3257,False,,Parameters reused,Successful,
+BTC,2024-12-28,3258,False,,Parameters reused,Successful,
+BTC,2024-12-29,3259,False,,Parameters reused,Successful,
+BTC,2024-12-30,3260,False,,Parameters reused,Successful,
+BTC,2024-12-31,3261,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-01-01,3262,False,,Parameters reused,Successful,
+BTC,2025-01-02,3263,False,,Parameters reused,Successful,
+BTC,2025-01-03,3264,False,,Parameters reused,Successful,
+BTC,2025-01-04,3265,False,,Parameters reused,Successful,
+BTC,2025-01-05,3266,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-01-06,3267,False,,Parameters reused,Successful,
+BTC,2025-01-07,3268,False,,Parameters reused,Successful,
+BTC,2025-01-08,3269,False,,Parameters reused,Successful,
+BTC,2025-01-09,3270,False,,Parameters reused,Successful,
+BTC,2025-01-10,3271,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-01-11,3272,False,,Parameters reused,Successful,
+BTC,2025-01-12,3273,False,,Parameters reused,Successful,
+BTC,2025-01-13,3274,False,,Parameters reused,Successful,
+BTC,2025-01-14,3275,False,,Parameters reused,Successful,
+BTC,2025-01-15,3276,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-01-16,3277,False,,Parameters reused,Successful,
+BTC,2025-01-17,3278,False,,Parameters reused,Successful,
+BTC,2025-01-18,3279,False,,Parameters reused,Successful,
+BTC,2025-01-19,3280,False,,Parameters reused,Successful,
+BTC,2025-01-20,3281,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-01-21,3282,False,,Parameters reused,Successful,
+BTC,2025-01-22,3283,False,,Parameters reused,Successful,
+BTC,2025-01-23,3284,False,,Parameters reused,Successful,
+BTC,2025-01-24,3285,False,,Parameters reused,Successful,
+BTC,2025-01-25,3286,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-01-26,3287,False,,Parameters reused,Successful,
+BTC,2025-01-27,3288,False,,Parameters reused,Successful,
+BTC,2025-01-28,3289,False,,Parameters reused,Successful,
+BTC,2025-01-29,3290,False,,Parameters reused,Successful,
+BTC,2025-01-30,3291,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-01-31,3292,False,,Parameters reused,Successful,
+BTC,2025-02-01,3293,False,,Parameters reused,Successful,
+BTC,2025-02-02,3294,False,,Parameters reused,Successful,
+BTC,2025-02-03,3295,False,,Parameters reused,Successful,
+BTC,2025-02-04,3296,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-02-05,3297,False,,Parameters reused,Successful,
+BTC,2025-02-06,3298,False,,Parameters reused,Successful,
+BTC,2025-02-07,3299,False,,Parameters reused,Successful,
+BTC,2025-02-08,3300,False,,Parameters reused,Successful,
+BTC,2025-02-09,3301,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-02-10,3302,False,,Parameters reused,Successful,
+BTC,2025-02-11,3303,False,,Parameters reused,Successful,
+BTC,2025-02-12,3304,False,,Parameters reused,Successful,
+BTC,2025-02-13,3305,False,,Parameters reused,Successful,
+BTC,2025-02-14,3306,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-02-15,3307,False,,Parameters reused,Successful,
+BTC,2025-02-16,3308,False,,Parameters reused,Successful,
+BTC,2025-02-17,3309,False,,Parameters reused,Successful,
+BTC,2025-02-18,3310,False,,Parameters reused,Successful,
+BTC,2025-02-19,3311,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-02-20,3312,False,,Parameters reused,Successful,
+BTC,2025-02-21,3313,False,,Parameters reused,Successful,
+BTC,2025-02-22,3314,False,,Parameters reused,Successful,
+BTC,2025-02-23,3315,False,,Parameters reused,Successful,
+BTC,2025-02-24,3316,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-02-25,3317,False,,Parameters reused,Successful,
+BTC,2025-02-26,3318,False,,Parameters reused,Successful,
+BTC,2025-02-27,3319,False,,Parameters reused,Successful,
+BTC,2025-02-28,3320,False,,Parameters reused,Successful,
+BTC,2025-03-01,3321,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-03-02,3322,False,,Parameters reused,Successful,
+BTC,2025-03-03,3323,False,,Parameters reused,Successful,
+BTC,2025-03-04,3324,False,,Parameters reused,Successful,
+BTC,2025-03-05,3325,False,,Parameters reused,Successful,
+BTC,2025-03-06,3326,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-03-07,3327,False,,Parameters reused,Successful,
+BTC,2025-03-08,3328,False,,Parameters reused,Successful,
+BTC,2025-03-09,3329,False,,Parameters reused,Successful,
+BTC,2025-03-10,3330,False,,Parameters reused,Successful,
+BTC,2025-03-11,3331,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-03-12,3332,False,,Parameters reused,Successful,
+BTC,2025-03-13,3333,False,,Parameters reused,Successful,
+BTC,2025-03-14,3334,False,,Parameters reused,Successful,
+BTC,2025-03-15,3335,False,,Parameters reused,Successful,
+BTC,2025-03-16,3336,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-03-17,3337,False,,Parameters reused,Successful,
+BTC,2025-03-18,3338,False,,Parameters reused,Successful,
+BTC,2025-03-19,3339,False,,Parameters reused,Successful,
+BTC,2025-03-20,3340,False,,Parameters reused,Successful,
+BTC,2025-03-21,3341,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-03-22,3342,False,,Parameters reused,Successful,
+BTC,2025-03-23,3343,False,,Parameters reused,Successful,
+BTC,2025-03-24,3344,False,,Parameters reused,Successful,
+BTC,2025-03-25,3345,False,,Parameters reused,Successful,
+BTC,2025-03-26,3346,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-03-27,3347,False,,Parameters reused,Successful,
+BTC,2025-03-28,3348,False,,Parameters reused,Successful,
+BTC,2025-03-29,3349,False,,Parameters reused,Successful,
+BTC,2025-03-30,3350,False,,Parameters reused,Successful,
+BTC,2025-03-31,3351,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-04-01,3352,False,,Parameters reused,Successful,
+BTC,2025-04-02,3353,False,,Parameters reused,Successful,
+BTC,2025-04-03,3354,False,,Parameters reused,Successful,
+BTC,2025-04-04,3355,False,,Parameters reused,Successful,
+BTC,2025-04-05,3356,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-04-06,3357,False,,Parameters reused,Successful,
+BTC,2025-04-07,3358,False,,Parameters reused,Successful,
+BTC,2025-04-08,3359,False,,Parameters reused,Successful,
+BTC,2025-04-09,3360,False,,Parameters reused,Successful,
+BTC,2025-04-10,3361,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-04-11,3362,False,,Parameters reused,Successful,
+BTC,2025-04-12,3363,False,,Parameters reused,Successful,
+BTC,2025-04-13,3364,False,,Parameters reused,Successful,
+BTC,2025-04-14,3365,False,,Parameters reused,Successful,
+BTC,2025-04-15,3366,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-04-16,3367,False,,Parameters reused,Successful,
+BTC,2025-04-17,3368,False,,Parameters reused,Successful,
+BTC,2025-04-18,3369,False,,Parameters reused,Successful,
+BTC,2025-04-19,3370,False,,Parameters reused,Successful,
+BTC,2025-04-20,3371,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-04-21,3372,False,,Parameters reused,Successful,
+BTC,2025-04-22,3373,False,,Parameters reused,Successful,
+BTC,2025-04-23,3374,False,,Parameters reused,Successful,
+BTC,2025-04-24,3375,False,,Parameters reused,Successful,
+BTC,2025-04-25,3376,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-04-26,3377,False,,Parameters reused,Successful,
+BTC,2025-04-27,3378,False,,Parameters reused,Successful,
+BTC,2025-04-28,3379,False,,Parameters reused,Successful,
+BTC,2025-04-29,3380,False,,Parameters reused,Successful,
+BTC,2025-04-30,3381,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-05-01,3382,False,,Parameters reused,Successful,
+BTC,2025-05-02,3383,False,,Parameters reused,Successful,
+BTC,2025-05-03,3384,False,,Parameters reused,Successful,
+BTC,2025-05-04,3385,False,,Parameters reused,Successful,
+BTC,2025-05-05,3386,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-05-06,3387,False,,Parameters reused,Successful,
+BTC,2025-05-07,3388,False,,Parameters reused,Successful,
+BTC,2025-05-08,3389,False,,Parameters reused,Successful,
+BTC,2025-05-09,3390,False,,Parameters reused,Successful,
+BTC,2025-05-10,3391,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-05-11,3392,False,,Parameters reused,Successful,
+BTC,2025-05-12,3393,False,,Parameters reused,Successful,
+BTC,2025-05-13,3394,False,,Parameters reused,Successful,
+BTC,2025-05-14,3395,False,,Parameters reused,Successful,
+BTC,2025-05-15,3396,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-05-16,3397,False,,Parameters reused,Successful,
+BTC,2025-05-17,3398,False,,Parameters reused,Successful,
+BTC,2025-05-18,3399,False,,Parameters reused,Successful,
+BTC,2025-05-19,3400,False,,Parameters reused,Successful,
+BTC,2025-05-20,3401,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-05-21,3402,False,,Parameters reused,Successful,
+BTC,2025-05-22,3403,False,,Parameters reused,Successful,
+BTC,2025-05-23,3404,False,,Parameters reused,Successful,
+BTC,2025-05-24,3405,False,,Parameters reused,Successful,
+BTC,2025-05-25,3406,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-05-26,3407,False,,Parameters reused,Successful,
+BTC,2025-05-27,3408,False,,Parameters reused,Successful,
+BTC,2025-05-28,3409,False,,Parameters reused,Successful,
+BTC,2025-05-29,3410,False,,Parameters reused,Successful,
+BTC,2025-05-30,3411,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-05-31,3412,False,,Parameters reused,Successful,
+BTC,2025-06-01,3413,False,,Parameters reused,Successful,
+BTC,2025-06-02,3414,False,,Parameters reused,Successful,
+BTC,2025-06-03,3415,False,,Parameters reused,Successful,
+BTC,2025-06-04,3416,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-06-05,3417,False,,Parameters reused,Successful,
+BTC,2025-06-06,3418,False,,Parameters reused,Successful,
+BTC,2025-06-07,3419,False,,Parameters reused,Successful,
+BTC,2025-06-08,3420,False,,Parameters reused,Successful,
+BTC,2025-06-09,3421,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-06-10,3422,False,,Parameters reused,Successful,
+BTC,2025-06-11,3423,False,,Parameters reused,Successful,
+BTC,2025-06-12,3424,False,,Parameters reused,Successful,
+BTC,2025-06-13,3425,False,,Parameters reused,Successful,
+BTC,2025-06-14,3426,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-06-15,3427,False,,Parameters reused,Successful,
+BTC,2025-06-16,3428,False,,Parameters reused,Successful,
+BTC,2025-06-17,3429,False,,Parameters reused,Successful,
+BTC,2025-06-18,3430,False,,Parameters reused,Successful,
+BTC,2025-06-19,3431,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-06-20,3432,False,,Parameters reused,Successful,
+BTC,2025-06-21,3433,False,,Parameters reused,Successful,
+BTC,2025-06-22,3434,False,,Parameters reused,Successful,
+BTC,2025-06-23,3435,False,,Parameters reused,Successful,
+BTC,2025-06-24,3436,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-06-25,3437,False,,Parameters reused,Successful,
+BTC,2025-06-26,3438,False,,Parameters reused,Successful,
+BTC,2025-06-27,3439,False,,Parameters reused,Successful,
+BTC,2025-06-28,3440,False,,Parameters reused,Successful,
+BTC,2025-06-29,3441,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-06-30,3442,False,,Parameters reused,Successful,
+BTC,2025-07-01,3443,False,,Parameters reused,Successful,
+BTC,2025-07-02,3444,False,,Parameters reused,Successful,
+BTC,2025-07-03,3445,False,,Parameters reused,Successful,
+BTC,2025-07-04,3446,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-07-05,3447,False,,Parameters reused,Successful,
+BTC,2025-07-06,3448,False,,Parameters reused,Successful,
+BTC,2025-07-07,3449,False,,Parameters reused,Successful,
+BTC,2025-07-08,3450,False,,Parameters reused,Successful,
+BTC,2025-07-09,3451,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-07-10,3452,False,,Parameters reused,Successful,
+BTC,2025-07-11,3453,False,,Parameters reused,Successful,
+BTC,2025-07-12,3454,False,,Parameters reused,Successful,
+BTC,2025-07-13,3455,False,,Parameters reused,Successful,
+BTC,2025-07-14,3456,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-07-15,3457,False,,Parameters reused,Successful,
+BTC,2025-07-16,3458,False,,Parameters reused,Successful,
+BTC,2025-07-17,3459,False,,Parameters reused,Successful,
+BTC,2025-07-18,3460,False,,Parameters reused,Successful,
+BTC,2025-07-19,3461,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-07-20,3462,False,,Parameters reused,Successful,
+BTC,2025-07-21,3463,False,,Parameters reused,Successful,
+BTC,2025-07-22,3464,False,,Parameters reused,Successful,
+BTC,2025-07-23,3465,False,,Parameters reused,Successful,
+BTC,2025-07-24,3466,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-07-25,3467,False,,Parameters reused,Successful,
+BTC,2025-07-26,3468,False,,Parameters reused,Successful,
+BTC,2025-07-27,3469,False,,Parameters reused,Successful,
+BTC,2025-07-28,3470,False,,Parameters reused,Successful,
+BTC,2025-07-29,3471,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-07-30,3472,False,,Parameters reused,Successful,
+BTC,2025-07-31,3473,False,,Parameters reused,Successful,
+BTC,2025-08-01,3474,False,,Parameters reused,Successful,
+BTC,2025-08-02,3475,False,,Parameters reused,Successful,
+BTC,2025-08-03,3476,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-08-04,3477,False,,Parameters reused,Successful,
+BTC,2025-08-05,3478,False,,Parameters reused,Successful,
+BTC,2025-08-06,3479,False,,Parameters reused,Successful,
+BTC,2025-08-07,3480,False,,Parameters reused,Successful,
+BTC,2025-08-08,3481,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-08-09,3482,False,,Parameters reused,Successful,
+BTC,2025-08-10,3483,False,,Parameters reused,Successful,
+BTC,2025-08-11,3484,False,,Parameters reused,Successful,
+BTC,2025-08-12,3485,False,,Parameters reused,Successful,
+BTC,2025-08-13,3486,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-08-14,3487,False,,Parameters reused,Successful,
+BTC,2025-08-15,3488,False,,Parameters reused,Successful,
+BTC,2025-08-16,3489,False,,Parameters reused,Successful,
+BTC,2025-08-17,3490,False,,Parameters reused,Successful,
+BTC,2025-08-18,3491,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-08-19,3492,False,,Parameters reused,Successful,
+BTC,2025-08-20,3493,False,,Parameters reused,Successful,
+BTC,2025-08-21,3494,False,,Parameters reused,Successful,
+BTC,2025-08-22,3495,False,,Parameters reused,Successful,
+BTC,2025-08-23,3496,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-08-24,3497,False,,Parameters reused,Successful,
+BTC,2025-08-25,3498,False,,Parameters reused,Successful,
+BTC,2025-08-26,3499,False,,Parameters reused,Successful,
+BTC,2025-08-27,3500,False,,Parameters reused,Successful,
+BTC,2025-08-28,3501,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-08-29,3502,False,,Parameters reused,Successful,
+BTC,2025-08-30,3503,False,,Parameters reused,Successful,
+BTC,2025-08-31,3504,False,,Parameters reused,Successful,
+BTC,2025-09-01,3505,False,,Parameters reused,Successful,
+BTC,2025-09-02,3506,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-09-03,3507,False,,Parameters reused,Successful,
+BTC,2025-09-04,3508,False,,Parameters reused,Successful,
+BTC,2025-09-05,3509,False,,Parameters reused,Successful,
+BTC,2025-09-06,3510,False,,Parameters reused,Successful,
+BTC,2025-09-07,3511,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-09-08,3512,False,,Parameters reused,Successful,
+BTC,2025-09-09,3513,False,,Parameters reused,Successful,
+BTC,2025-09-10,3514,False,,Parameters reused,Successful,
+BTC,2025-09-11,3515,False,,Parameters reused,Successful,
+BTC,2025-09-12,3516,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-09-13,3517,False,,Parameters reused,Successful,
+BTC,2025-09-14,3518,False,,Parameters reused,Successful,
+BTC,2025-09-15,3519,False,,Parameters reused,Successful,
+BTC,2025-09-16,3520,False,,Parameters reused,Successful,
+BTC,2025-09-17,3521,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-09-18,3522,False,,Parameters reused,Successful,
+BTC,2025-09-19,3523,False,,Parameters reused,Successful,
+BTC,2025-09-20,3524,False,,Parameters reused,Successful,
+BTC,2025-09-21,3525,False,,Parameters reused,Successful,
+BTC,2025-09-22,3526,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-09-23,3527,False,,Parameters reused,Successful,
+BTC,2025-09-24,3528,False,,Parameters reused,Successful,
+BTC,2025-09-25,3529,False,,Parameters reused,Successful,
+BTC,2025-09-26,3530,False,,Parameters reused,Successful,
+BTC,2025-09-27,3531,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-09-28,3532,False,,Parameters reused,Successful,
+BTC,2025-09-29,3533,False,,Parameters reused,Successful,
+BTC,2025-09-30,3534,False,,Parameters reused,Successful,
+BTC,2025-10-01,3535,False,,Parameters reused,Successful,
+BTC,2025-10-02,3536,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-10-03,3537,False,,Parameters reused,Successful,
+BTC,2025-10-04,3538,False,,Parameters reused,Successful,
+BTC,2025-10-05,3539,False,,Parameters reused,Successful,
+BTC,2025-10-06,3540,False,,Parameters reused,Successful,
+BTC,2025-10-07,3541,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-10-08,3542,False,,Parameters reused,Successful,
+BTC,2025-10-09,3543,False,,Parameters reused,Successful,
+BTC,2025-10-10,3544,False,,Parameters reused,Successful,
+BTC,2025-10-11,3545,False,,Parameters reused,Successful,
+BTC,2025-10-12,3546,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-10-13,3547,False,,Parameters reused,Successful,
+BTC,2025-10-14,3548,False,,Parameters reused,Successful,
+BTC,2025-10-15,3549,False,,Parameters reused,Successful,
+BTC,2025-10-16,3550,False,,Parameters reused,Successful,
+BTC,2025-10-17,3551,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-10-18,3552,False,,Parameters reused,Successful,
+BTC,2025-10-19,3553,False,,Parameters reused,Successful,
+BTC,2025-10-20,3554,False,,Parameters reused,Successful,
+BTC,2025-10-21,3555,False,,Parameters reused,Successful,
+BTC,2025-10-22,3556,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-10-23,3557,False,,Parameters reused,Successful,
+BTC,2025-10-24,3558,False,,Parameters reused,Successful,
+BTC,2025-10-25,3559,False,,Parameters reused,Successful,
+BTC,2025-10-26,3560,False,,Parameters reused,Successful,
+BTC,2025-10-27,3561,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-10-28,3562,False,,Parameters reused,Successful,
+BTC,2025-10-29,3563,False,,Parameters reused,Successful,
+BTC,2025-10-30,3564,False,,Parameters reused,Successful,
+BTC,2025-10-31,3565,False,,Parameters reused,Successful,
+BTC,2025-11-01,3566,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-11-02,3567,False,,Parameters reused,Successful,
+BTC,2025-11-03,3568,False,,Parameters reused,Successful,
+BTC,2025-11-04,3569,False,,Parameters reused,Successful,
+BTC,2025-11-05,3570,False,,Parameters reused,Successful,
+BTC,2025-11-06,3571,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-11-07,3572,False,,Parameters reused,Successful,
+BTC,2025-11-08,3573,False,,Parameters reused,Successful,
+BTC,2025-11-09,3574,False,,Parameters reused,Successful,
+BTC,2025-11-10,3575,False,,Parameters reused,Successful,
+BTC,2025-11-11,3576,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-11-12,3577,False,,Parameters reused,Successful,
+BTC,2025-11-13,3578,False,,Parameters reused,Successful,
+BTC,2025-11-14,3579,False,,Parameters reused,Successful,
+BTC,2025-11-15,3580,False,,Parameters reused,Successful,
+BTC,2025-11-16,3581,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-11-17,3582,False,,Parameters reused,Successful,
+BTC,2025-11-18,3583,False,,Parameters reused,Successful,
+BTC,2025-11-19,3584,False,,Parameters reused,Successful,
+BTC,2025-11-20,3585,False,,Parameters reused,Successful,
+BTC,2025-11-21,3586,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-11-22,3587,False,,Parameters reused,Successful,
+BTC,2025-11-23,3588,False,,Parameters reused,Successful,
+BTC,2025-11-24,3589,False,,Parameters reused,Successful,
+BTC,2025-11-25,3590,False,,Parameters reused,Successful,
+BTC,2025-11-26,3591,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-11-27,3592,False,,Parameters reused,Successful,
+BTC,2025-11-28,3593,False,,Parameters reused,Successful,
+BTC,2025-11-29,3594,False,,Parameters reused,Successful,
+BTC,2025-11-30,3595,False,,Parameters reused,Successful,
+BTC,2025-12-01,3596,True,0.0,Converged,Successful,Optimization terminated successfully
+BTC,2025-12-02,3597,False,,Parameters reused,Successful,
+BTC,2025-12-03,3598,False,,Parameters reused,Successful,
+BTC,2025-12-04,3599,False,,Parameters reused,Successful,
+BTC,2025-12-05,3600,False,,Parameters reused,Successful,
+BTC,2025-12-06,3601,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-05-05,2320,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-05-06,2321,False,,Parameters reused,Successful,
+ETH,2024-05-07,2322,False,,Parameters reused,Successful,
+ETH,2024-05-08,2323,False,,Parameters reused,Successful,
+ETH,2024-05-09,2324,False,,Parameters reused,Successful,
+ETH,2024-05-10,2325,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-05-11,2326,False,,Parameters reused,Successful,
+ETH,2024-05-12,2327,False,,Parameters reused,Successful,
+ETH,2024-05-13,2328,False,,Parameters reused,Successful,
+ETH,2024-05-14,2329,False,,Parameters reused,Successful,
+ETH,2024-05-15,2330,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-05-16,2331,False,,Parameters reused,Successful,
+ETH,2024-05-17,2332,False,,Parameters reused,Successful,
+ETH,2024-05-18,2333,False,,Parameters reused,Successful,
+ETH,2024-05-19,2334,False,,Parameters reused,Successful,
+ETH,2024-05-20,2335,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-05-21,2336,False,,Parameters reused,Successful,
+ETH,2024-05-22,2337,False,,Parameters reused,Successful,
+ETH,2024-05-23,2338,False,,Parameters reused,Successful,
+ETH,2024-05-24,2339,False,,Parameters reused,Successful,
+ETH,2024-05-25,2340,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-05-26,2341,False,,Parameters reused,Successful,
+ETH,2024-05-27,2342,False,,Parameters reused,Successful,
+ETH,2024-05-28,2343,False,,Parameters reused,Successful,
+ETH,2024-05-29,2344,False,,Parameters reused,Successful,
+ETH,2024-05-30,2345,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-05-31,2346,False,,Parameters reused,Successful,
+ETH,2024-06-01,2347,False,,Parameters reused,Successful,
+ETH,2024-06-02,2348,False,,Parameters reused,Successful,
+ETH,2024-06-03,2349,False,,Parameters reused,Successful,
+ETH,2024-06-04,2350,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-06-05,2351,False,,Parameters reused,Successful,
+ETH,2024-06-06,2352,False,,Parameters reused,Successful,
+ETH,2024-06-07,2353,False,,Parameters reused,Successful,
+ETH,2024-06-08,2354,False,,Parameters reused,Successful,
+ETH,2024-06-09,2355,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-06-10,2356,False,,Parameters reused,Successful,
+ETH,2024-06-11,2357,False,,Parameters reused,Successful,
+ETH,2024-06-12,2358,False,,Parameters reused,Successful,
+ETH,2024-06-13,2359,False,,Parameters reused,Successful,
+ETH,2024-06-14,2360,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-06-15,2361,False,,Parameters reused,Successful,
+ETH,2024-06-16,2362,False,,Parameters reused,Successful,
+ETH,2024-06-17,2363,False,,Parameters reused,Successful,
+ETH,2024-06-18,2364,False,,Parameters reused,Successful,
+ETH,2024-06-19,2365,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-06-20,2366,False,,Parameters reused,Successful,
+ETH,2024-06-21,2367,False,,Parameters reused,Successful,
+ETH,2024-06-22,2368,False,,Parameters reused,Successful,
+ETH,2024-06-23,2369,False,,Parameters reused,Successful,
+ETH,2024-06-24,2370,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-06-25,2371,False,,Parameters reused,Successful,
+ETH,2024-06-26,2372,False,,Parameters reused,Successful,
+ETH,2024-06-27,2373,False,,Parameters reused,Successful,
+ETH,2024-06-28,2374,False,,Parameters reused,Successful,
+ETH,2024-06-29,2375,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-06-30,2376,False,,Parameters reused,Successful,
+ETH,2024-07-01,2377,False,,Parameters reused,Successful,
+ETH,2024-07-02,2378,False,,Parameters reused,Successful,
+ETH,2024-07-03,2379,False,,Parameters reused,Successful,
+ETH,2024-07-04,2380,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-07-05,2381,False,,Parameters reused,Successful,
+ETH,2024-07-06,2382,False,,Parameters reused,Successful,
+ETH,2024-07-07,2383,False,,Parameters reused,Successful,
+ETH,2024-07-08,2384,False,,Parameters reused,Successful,
+ETH,2024-07-09,2385,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-07-10,2386,False,,Parameters reused,Successful,
+ETH,2024-07-11,2387,False,,Parameters reused,Successful,
+ETH,2024-07-12,2388,False,,Parameters reused,Successful,
+ETH,2024-07-13,2389,False,,Parameters reused,Successful,
+ETH,2024-07-14,2390,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-07-15,2391,False,,Parameters reused,Successful,
+ETH,2024-07-16,2392,False,,Parameters reused,Successful,
+ETH,2024-07-17,2393,False,,Parameters reused,Successful,
+ETH,2024-07-18,2394,False,,Parameters reused,Successful,
+ETH,2024-07-19,2395,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-07-20,2396,False,,Parameters reused,Successful,
+ETH,2024-07-21,2397,False,,Parameters reused,Successful,
+ETH,2024-07-22,2398,False,,Parameters reused,Successful,
+ETH,2024-07-23,2399,False,,Parameters reused,Successful,
+ETH,2024-07-24,2400,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-07-25,2401,False,,Parameters reused,Successful,
+ETH,2024-07-26,2402,False,,Parameters reused,Successful,
+ETH,2024-07-27,2403,False,,Parameters reused,Successful,
+ETH,2024-07-28,2404,False,,Parameters reused,Successful,
+ETH,2024-07-29,2405,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-07-30,2406,False,,Parameters reused,Successful,
+ETH,2024-07-31,2407,False,,Parameters reused,Successful,
+ETH,2024-08-01,2408,False,,Parameters reused,Successful,
+ETH,2024-08-02,2409,False,,Parameters reused,Successful,
+ETH,2024-08-03,2410,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-08-04,2411,False,,Parameters reused,Successful,
+ETH,2024-08-05,2412,False,,Parameters reused,Successful,
+ETH,2024-08-06,2413,False,,Parameters reused,Successful,
+ETH,2024-08-07,2414,False,,Parameters reused,Successful,
+ETH,2024-08-08,2415,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-08-09,2416,False,,Parameters reused,Successful,
+ETH,2024-08-10,2417,False,,Parameters reused,Successful,
+ETH,2024-08-11,2418,False,,Parameters reused,Successful,
+ETH,2024-08-12,2419,False,,Parameters reused,Successful,
+ETH,2024-08-13,2420,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-08-14,2421,False,,Parameters reused,Successful,
+ETH,2024-08-15,2422,False,,Parameters reused,Successful,
+ETH,2024-08-16,2423,False,,Parameters reused,Successful,
+ETH,2024-08-17,2424,False,,Parameters reused,Successful,
+ETH,2024-08-18,2425,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-08-19,2426,False,,Parameters reused,Successful,
+ETH,2024-08-20,2427,False,,Parameters reused,Successful,
+ETH,2024-08-21,2428,False,,Parameters reused,Successful,
+ETH,2024-08-22,2429,False,,Parameters reused,Successful,
+ETH,2024-08-23,2430,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-08-24,2431,False,,Parameters reused,Successful,
+ETH,2024-08-25,2432,False,,Parameters reused,Successful,
+ETH,2024-08-26,2433,False,,Parameters reused,Successful,
+ETH,2024-08-27,2434,False,,Parameters reused,Successful,
+ETH,2024-08-28,2435,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-08-29,2436,False,,Parameters reused,Successful,
+ETH,2024-08-30,2437,False,,Parameters reused,Successful,
+ETH,2024-08-31,2438,False,,Parameters reused,Successful,
+ETH,2024-09-01,2439,False,,Parameters reused,Successful,
+ETH,2024-09-02,2440,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-09-03,2441,False,,Parameters reused,Successful,
+ETH,2024-09-04,2442,False,,Parameters reused,Successful,
+ETH,2024-09-05,2443,False,,Parameters reused,Successful,
+ETH,2024-09-06,2444,False,,Parameters reused,Successful,
+ETH,2024-09-07,2445,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-09-08,2446,False,,Parameters reused,Successful,
+ETH,2024-09-09,2447,False,,Parameters reused,Successful,
+ETH,2024-09-10,2448,False,,Parameters reused,Successful,
+ETH,2024-09-11,2449,False,,Parameters reused,Successful,
+ETH,2024-09-12,2450,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-09-13,2451,False,,Parameters reused,Successful,
+ETH,2024-09-14,2452,False,,Parameters reused,Successful,
+ETH,2024-09-15,2453,False,,Parameters reused,Successful,
+ETH,2024-09-16,2454,False,,Parameters reused,Successful,
+ETH,2024-09-17,2455,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-09-18,2456,False,,Parameters reused,Successful,
+ETH,2024-09-19,2457,False,,Parameters reused,Successful,
+ETH,2024-09-20,2458,False,,Parameters reused,Successful,
+ETH,2024-09-21,2459,False,,Parameters reused,Successful,
+ETH,2024-09-22,2460,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-09-23,2461,False,,Parameters reused,Successful,
+ETH,2024-09-24,2462,False,,Parameters reused,Successful,
+ETH,2024-09-25,2463,False,,Parameters reused,Successful,
+ETH,2024-09-26,2464,False,,Parameters reused,Successful,
+ETH,2024-09-27,2465,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-09-28,2466,False,,Parameters reused,Successful,
+ETH,2024-09-29,2467,False,,Parameters reused,Successful,
+ETH,2024-09-30,2468,False,,Parameters reused,Successful,
+ETH,2024-10-01,2469,False,,Parameters reused,Successful,
+ETH,2024-10-02,2470,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-10-03,2471,False,,Parameters reused,Successful,
+ETH,2024-10-04,2472,False,,Parameters reused,Successful,
+ETH,2024-10-05,2473,False,,Parameters reused,Successful,
+ETH,2024-10-06,2474,False,,Parameters reused,Successful,
+ETH,2024-10-07,2475,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-10-08,2476,False,,Parameters reused,Successful,
+ETH,2024-10-09,2477,False,,Parameters reused,Successful,
+ETH,2024-10-10,2478,False,,Parameters reused,Successful,
+ETH,2024-10-11,2479,False,,Parameters reused,Successful,
+ETH,2024-10-12,2480,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-10-13,2481,False,,Parameters reused,Successful,
+ETH,2024-10-14,2482,False,,Parameters reused,Successful,
+ETH,2024-10-15,2483,False,,Parameters reused,Successful,
+ETH,2024-10-16,2484,False,,Parameters reused,Successful,
+ETH,2024-10-17,2485,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-10-18,2486,False,,Parameters reused,Successful,
+ETH,2024-10-19,2487,False,,Parameters reused,Successful,
+ETH,2024-10-20,2488,False,,Parameters reused,Successful,
+ETH,2024-10-21,2489,False,,Parameters reused,Successful,
+ETH,2024-10-22,2490,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-10-23,2491,False,,Parameters reused,Successful,
+ETH,2024-10-24,2492,False,,Parameters reused,Successful,
+ETH,2024-10-25,2493,False,,Parameters reused,Successful,
+ETH,2024-10-26,2494,False,,Parameters reused,Successful,
+ETH,2024-10-27,2495,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-10-28,2496,False,,Parameters reused,Successful,
+ETH,2024-10-29,2497,False,,Parameters reused,Successful,
+ETH,2024-10-30,2498,False,,Parameters reused,Successful,
+ETH,2024-10-31,2499,False,,Parameters reused,Successful,
+ETH,2024-11-01,2500,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-11-02,2501,False,,Parameters reused,Successful,
+ETH,2024-11-03,2502,False,,Parameters reused,Successful,
+ETH,2024-11-04,2503,False,,Parameters reused,Successful,
+ETH,2024-11-05,2504,False,,Parameters reused,Successful,
+ETH,2024-11-06,2505,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-11-07,2506,False,,Parameters reused,Successful,
+ETH,2024-11-08,2507,False,,Parameters reused,Successful,
+ETH,2024-11-09,2508,False,,Parameters reused,Successful,
+ETH,2024-11-10,2509,False,,Parameters reused,Successful,
+ETH,2024-11-11,2510,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-11-12,2511,False,,Parameters reused,Successful,
+ETH,2024-11-13,2512,False,,Parameters reused,Successful,
+ETH,2024-11-14,2513,False,,Parameters reused,Successful,
+ETH,2024-11-15,2514,False,,Parameters reused,Successful,
+ETH,2024-11-16,2515,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-11-17,2516,False,,Parameters reused,Successful,
+ETH,2024-11-18,2517,False,,Parameters reused,Successful,
+ETH,2024-11-19,2518,False,,Parameters reused,Successful,
+ETH,2024-11-20,2519,False,,Parameters reused,Successful,
+ETH,2024-11-21,2520,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-11-22,2521,False,,Parameters reused,Successful,
+ETH,2024-11-23,2522,False,,Parameters reused,Successful,
+ETH,2024-11-24,2523,False,,Parameters reused,Successful,
+ETH,2024-11-25,2524,False,,Parameters reused,Successful,
+ETH,2024-11-26,2525,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-11-27,2526,False,,Parameters reused,Successful,
+ETH,2024-11-28,2527,False,,Parameters reused,Successful,
+ETH,2024-11-29,2528,False,,Parameters reused,Successful,
+ETH,2024-11-30,2529,False,,Parameters reused,Successful,
+ETH,2024-12-01,2530,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-12-02,2531,False,,Parameters reused,Successful,
+ETH,2024-12-03,2532,False,,Parameters reused,Successful,
+ETH,2024-12-04,2533,False,,Parameters reused,Successful,
+ETH,2024-12-05,2534,False,,Parameters reused,Successful,
+ETH,2024-12-06,2535,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-12-07,2536,False,,Parameters reused,Successful,
+ETH,2024-12-08,2537,False,,Parameters reused,Successful,
+ETH,2024-12-09,2538,False,,Parameters reused,Successful,
+ETH,2024-12-10,2539,False,,Parameters reused,Successful,
+ETH,2024-12-11,2540,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-12-12,2541,False,,Parameters reused,Successful,
+ETH,2024-12-13,2542,False,,Parameters reused,Successful,
+ETH,2024-12-14,2543,False,,Parameters reused,Successful,
+ETH,2024-12-15,2544,False,,Parameters reused,Successful,
+ETH,2024-12-16,2545,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-12-17,2546,False,,Parameters reused,Successful,
+ETH,2024-12-18,2547,False,,Parameters reused,Successful,
+ETH,2024-12-19,2548,False,,Parameters reused,Successful,
+ETH,2024-12-20,2549,False,,Parameters reused,Successful,
+ETH,2024-12-21,2550,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-12-22,2551,False,,Parameters reused,Successful,
+ETH,2024-12-23,2552,False,,Parameters reused,Successful,
+ETH,2024-12-24,2553,False,,Parameters reused,Successful,
+ETH,2024-12-25,2554,False,,Parameters reused,Successful,
+ETH,2024-12-26,2555,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2024-12-27,2556,False,,Parameters reused,Successful,
+ETH,2024-12-28,2557,False,,Parameters reused,Successful,
+ETH,2024-12-29,2558,False,,Parameters reused,Successful,
+ETH,2024-12-30,2559,False,,Parameters reused,Successful,
+ETH,2024-12-31,2560,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-01-01,2561,False,,Parameters reused,Successful,
+ETH,2025-01-02,2562,False,,Parameters reused,Successful,
+ETH,2025-01-03,2563,False,,Parameters reused,Successful,
+ETH,2025-01-04,2564,False,,Parameters reused,Successful,
+ETH,2025-01-05,2565,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-01-06,2566,False,,Parameters reused,Successful,
+ETH,2025-01-07,2567,False,,Parameters reused,Successful,
+ETH,2025-01-08,2568,False,,Parameters reused,Successful,
+ETH,2025-01-09,2569,False,,Parameters reused,Successful,
+ETH,2025-01-10,2570,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-01-11,2571,False,,Parameters reused,Successful,
+ETH,2025-01-12,2572,False,,Parameters reused,Successful,
+ETH,2025-01-13,2573,False,,Parameters reused,Successful,
+ETH,2025-01-14,2574,False,,Parameters reused,Successful,
+ETH,2025-01-15,2575,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-01-16,2576,False,,Parameters reused,Successful,
+ETH,2025-01-17,2577,False,,Parameters reused,Successful,
+ETH,2025-01-18,2578,False,,Parameters reused,Successful,
+ETH,2025-01-19,2579,False,,Parameters reused,Successful,
+ETH,2025-01-20,2580,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-01-21,2581,False,,Parameters reused,Successful,
+ETH,2025-01-22,2582,False,,Parameters reused,Successful,
+ETH,2025-01-23,2583,False,,Parameters reused,Successful,
+ETH,2025-01-24,2584,False,,Parameters reused,Successful,
+ETH,2025-01-25,2585,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-01-26,2586,False,,Parameters reused,Successful,
+ETH,2025-01-27,2587,False,,Parameters reused,Successful,
+ETH,2025-01-28,2588,False,,Parameters reused,Successful,
+ETH,2025-01-29,2589,False,,Parameters reused,Successful,
+ETH,2025-01-30,2590,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-01-31,2591,False,,Parameters reused,Successful,
+ETH,2025-02-01,2592,False,,Parameters reused,Successful,
+ETH,2025-02-02,2593,False,,Parameters reused,Successful,
+ETH,2025-02-03,2594,False,,Parameters reused,Successful,
+ETH,2025-02-04,2595,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-02-05,2596,False,,Parameters reused,Successful,
+ETH,2025-02-06,2597,False,,Parameters reused,Successful,
+ETH,2025-02-07,2598,False,,Parameters reused,Successful,
+ETH,2025-02-08,2599,False,,Parameters reused,Successful,
+ETH,2025-02-09,2600,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-02-10,2601,False,,Parameters reused,Successful,
+ETH,2025-02-11,2602,False,,Parameters reused,Successful,
+ETH,2025-02-12,2603,False,,Parameters reused,Successful,
+ETH,2025-02-13,2604,False,,Parameters reused,Successful,
+ETH,2025-02-14,2605,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-02-15,2606,False,,Parameters reused,Successful,
+ETH,2025-02-16,2607,False,,Parameters reused,Successful,
+ETH,2025-02-17,2608,False,,Parameters reused,Successful,
+ETH,2025-02-18,2609,False,,Parameters reused,Successful,
+ETH,2025-02-19,2610,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-02-20,2611,False,,Parameters reused,Successful,
+ETH,2025-02-21,2612,False,,Parameters reused,Successful,
+ETH,2025-02-22,2613,False,,Parameters reused,Successful,
+ETH,2025-02-23,2614,False,,Parameters reused,Successful,
+ETH,2025-02-24,2615,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-02-25,2616,False,,Parameters reused,Successful,
+ETH,2025-02-26,2617,False,,Parameters reused,Successful,
+ETH,2025-02-27,2618,False,,Parameters reused,Successful,
+ETH,2025-02-28,2619,False,,Parameters reused,Successful,
+ETH,2025-03-01,2620,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-03-02,2621,False,,Parameters reused,Successful,
+ETH,2025-03-03,2622,False,,Parameters reused,Successful,
+ETH,2025-03-04,2623,False,,Parameters reused,Successful,
+ETH,2025-03-05,2624,False,,Parameters reused,Successful,
+ETH,2025-03-06,2625,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-03-07,2626,False,,Parameters reused,Successful,
+ETH,2025-03-08,2627,False,,Parameters reused,Successful,
+ETH,2025-03-09,2628,False,,Parameters reused,Successful,
+ETH,2025-03-10,2629,False,,Parameters reused,Successful,
+ETH,2025-03-11,2630,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-03-12,2631,False,,Parameters reused,Successful,
+ETH,2025-03-13,2632,False,,Parameters reused,Successful,
+ETH,2025-03-14,2633,False,,Parameters reused,Successful,
+ETH,2025-03-15,2634,False,,Parameters reused,Successful,
+ETH,2025-03-16,2635,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-03-17,2636,False,,Parameters reused,Successful,
+ETH,2025-03-18,2637,False,,Parameters reused,Successful,
+ETH,2025-03-19,2638,False,,Parameters reused,Successful,
+ETH,2025-03-20,2639,False,,Parameters reused,Successful,
+ETH,2025-03-21,2640,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-03-22,2641,False,,Parameters reused,Successful,
+ETH,2025-03-23,2642,False,,Parameters reused,Successful,
+ETH,2025-03-24,2643,False,,Parameters reused,Successful,
+ETH,2025-03-25,2644,False,,Parameters reused,Successful,
+ETH,2025-03-26,2645,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-03-27,2646,False,,Parameters reused,Successful,
+ETH,2025-03-28,2647,False,,Parameters reused,Successful,
+ETH,2025-03-29,2648,False,,Parameters reused,Successful,
+ETH,2025-03-30,2649,False,,Parameters reused,Successful,
+ETH,2025-03-31,2650,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-04-01,2651,False,,Parameters reused,Successful,
+ETH,2025-04-02,2652,False,,Parameters reused,Successful,
+ETH,2025-04-03,2653,False,,Parameters reused,Successful,
+ETH,2025-04-04,2654,False,,Parameters reused,Successful,
+ETH,2025-04-05,2655,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-04-06,2656,False,,Parameters reused,Successful,
+ETH,2025-04-07,2657,False,,Parameters reused,Successful,
+ETH,2025-04-08,2658,False,,Parameters reused,Successful,
+ETH,2025-04-09,2659,False,,Parameters reused,Successful,
+ETH,2025-04-10,2660,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-04-11,2661,False,,Parameters reused,Successful,
+ETH,2025-04-12,2662,False,,Parameters reused,Successful,
+ETH,2025-04-13,2663,False,,Parameters reused,Successful,
+ETH,2025-04-14,2664,False,,Parameters reused,Successful,
+ETH,2025-04-15,2665,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-04-16,2666,False,,Parameters reused,Successful,
+ETH,2025-04-17,2667,False,,Parameters reused,Successful,
+ETH,2025-04-18,2668,False,,Parameters reused,Successful,
+ETH,2025-04-19,2669,False,,Parameters reused,Successful,
+ETH,2025-04-20,2670,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-04-21,2671,False,,Parameters reused,Successful,
+ETH,2025-04-22,2672,False,,Parameters reused,Successful,
+ETH,2025-04-23,2673,False,,Parameters reused,Successful,
+ETH,2025-04-24,2674,False,,Parameters reused,Successful,
+ETH,2025-04-25,2675,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-04-26,2676,False,,Parameters reused,Successful,
+ETH,2025-04-27,2677,False,,Parameters reused,Successful,
+ETH,2025-04-28,2678,False,,Parameters reused,Successful,
+ETH,2025-04-29,2679,False,,Parameters reused,Successful,
+ETH,2025-04-30,2680,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-05-01,2681,False,,Parameters reused,Successful,
+ETH,2025-05-02,2682,False,,Parameters reused,Successful,
+ETH,2025-05-03,2683,False,,Parameters reused,Successful,
+ETH,2025-05-04,2684,False,,Parameters reused,Successful,
+ETH,2025-05-05,2685,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-05-06,2686,False,,Parameters reused,Successful,
+ETH,2025-05-07,2687,False,,Parameters reused,Successful,
+ETH,2025-05-08,2688,False,,Parameters reused,Successful,
+ETH,2025-05-09,2689,False,,Parameters reused,Successful,
+ETH,2025-05-10,2690,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-05-11,2691,False,,Parameters reused,Successful,
+ETH,2025-05-12,2692,False,,Parameters reused,Successful,
+ETH,2025-05-13,2693,False,,Parameters reused,Successful,
+ETH,2025-05-14,2694,False,,Parameters reused,Successful,
+ETH,2025-05-15,2695,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-05-16,2696,False,,Parameters reused,Successful,
+ETH,2025-05-17,2697,False,,Parameters reused,Successful,
+ETH,2025-05-18,2698,False,,Parameters reused,Successful,
+ETH,2025-05-19,2699,False,,Parameters reused,Successful,
+ETH,2025-05-20,2700,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-05-21,2701,False,,Parameters reused,Successful,
+ETH,2025-05-22,2702,False,,Parameters reused,Successful,
+ETH,2025-05-23,2703,False,,Parameters reused,Successful,
+ETH,2025-05-24,2704,False,,Parameters reused,Successful,
+ETH,2025-05-25,2705,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-05-26,2706,False,,Parameters reused,Successful,
+ETH,2025-05-27,2707,False,,Parameters reused,Successful,
+ETH,2025-05-28,2708,False,,Parameters reused,Successful,
+ETH,2025-05-29,2709,False,,Parameters reused,Successful,
+ETH,2025-05-30,2710,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-05-31,2711,False,,Parameters reused,Successful,
+ETH,2025-06-01,2712,False,,Parameters reused,Successful,
+ETH,2025-06-02,2713,False,,Parameters reused,Successful,
+ETH,2025-06-03,2714,False,,Parameters reused,Successful,
+ETH,2025-06-04,2715,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-06-05,2716,False,,Parameters reused,Successful,
+ETH,2025-06-06,2717,False,,Parameters reused,Successful,
+ETH,2025-06-07,2718,False,,Parameters reused,Successful,
+ETH,2025-06-08,2719,False,,Parameters reused,Successful,
+ETH,2025-06-09,2720,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-06-10,2721,False,,Parameters reused,Successful,
+ETH,2025-06-11,2722,False,,Parameters reused,Successful,
+ETH,2025-06-12,2723,False,,Parameters reused,Successful,
+ETH,2025-06-13,2724,False,,Parameters reused,Successful,
+ETH,2025-06-14,2725,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-06-15,2726,False,,Parameters reused,Successful,
+ETH,2025-06-16,2727,False,,Parameters reused,Successful,
+ETH,2025-06-17,2728,False,,Parameters reused,Successful,
+ETH,2025-06-18,2729,False,,Parameters reused,Successful,
+ETH,2025-06-19,2730,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-06-20,2731,False,,Parameters reused,Successful,
+ETH,2025-06-21,2732,False,,Parameters reused,Successful,
+ETH,2025-06-22,2733,False,,Parameters reused,Successful,
+ETH,2025-06-23,2734,False,,Parameters reused,Successful,
+ETH,2025-06-24,2735,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-06-25,2736,False,,Parameters reused,Successful,
+ETH,2025-06-26,2737,False,,Parameters reused,Successful,
+ETH,2025-06-27,2738,False,,Parameters reused,Successful,
+ETH,2025-06-28,2739,False,,Parameters reused,Successful,
+ETH,2025-06-29,2740,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-06-30,2741,False,,Parameters reused,Successful,
+ETH,2025-07-01,2742,False,,Parameters reused,Successful,
+ETH,2025-07-02,2743,False,,Parameters reused,Successful,
+ETH,2025-07-03,2744,False,,Parameters reused,Successful,
+ETH,2025-07-04,2745,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-07-05,2746,False,,Parameters reused,Successful,
+ETH,2025-07-06,2747,False,,Parameters reused,Successful,
+ETH,2025-07-07,2748,False,,Parameters reused,Successful,
+ETH,2025-07-08,2749,False,,Parameters reused,Successful,
+ETH,2025-07-09,2750,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-07-10,2751,False,,Parameters reused,Successful,
+ETH,2025-07-11,2752,False,,Parameters reused,Successful,
+ETH,2025-07-12,2753,False,,Parameters reused,Successful,
+ETH,2025-07-13,2754,False,,Parameters reused,Successful,
+ETH,2025-07-14,2755,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-07-15,2756,False,,Parameters reused,Successful,
+ETH,2025-07-16,2757,False,,Parameters reused,Successful,
+ETH,2025-07-17,2758,False,,Parameters reused,Successful,
+ETH,2025-07-18,2759,False,,Parameters reused,Successful,
+ETH,2025-07-19,2760,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-07-20,2761,False,,Parameters reused,Successful,
+ETH,2025-07-21,2762,False,,Parameters reused,Successful,
+ETH,2025-07-22,2763,False,,Parameters reused,Successful,
+ETH,2025-07-23,2764,False,,Parameters reused,Successful,
+ETH,2025-07-24,2765,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-07-25,2766,False,,Parameters reused,Successful,
+ETH,2025-07-26,2767,False,,Parameters reused,Successful,
+ETH,2025-07-27,2768,False,,Parameters reused,Successful,
+ETH,2025-07-28,2769,False,,Parameters reused,Successful,
+ETH,2025-07-29,2770,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-07-30,2771,False,,Parameters reused,Successful,
+ETH,2025-07-31,2772,False,,Parameters reused,Successful,
+ETH,2025-08-01,2773,False,,Parameters reused,Successful,
+ETH,2025-08-02,2774,False,,Parameters reused,Successful,
+ETH,2025-08-03,2775,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-08-04,2776,False,,Parameters reused,Successful,
+ETH,2025-08-05,2777,False,,Parameters reused,Successful,
+ETH,2025-08-06,2778,False,,Parameters reused,Successful,
+ETH,2025-08-07,2779,False,,Parameters reused,Successful,
+ETH,2025-08-08,2780,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-08-09,2781,False,,Parameters reused,Successful,
+ETH,2025-08-10,2782,False,,Parameters reused,Successful,
+ETH,2025-08-11,2783,False,,Parameters reused,Successful,
+ETH,2025-08-12,2784,False,,Parameters reused,Successful,
+ETH,2025-08-13,2785,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-08-14,2786,False,,Parameters reused,Successful,
+ETH,2025-08-15,2787,False,,Parameters reused,Successful,
+ETH,2025-08-16,2788,False,,Parameters reused,Successful,
+ETH,2025-08-17,2789,False,,Parameters reused,Successful,
+ETH,2025-08-18,2790,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-08-19,2791,False,,Parameters reused,Successful,
+ETH,2025-08-20,2792,False,,Parameters reused,Successful,
+ETH,2025-08-21,2793,False,,Parameters reused,Successful,
+ETH,2025-08-22,2794,False,,Parameters reused,Successful,
+ETH,2025-08-23,2795,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-08-24,2796,False,,Parameters reused,Successful,
+ETH,2025-08-25,2797,False,,Parameters reused,Successful,
+ETH,2025-08-26,2798,False,,Parameters reused,Successful,
+ETH,2025-08-27,2799,False,,Parameters reused,Successful,
+ETH,2025-08-28,2800,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-08-29,2801,False,,Parameters reused,Successful,
+ETH,2025-08-30,2802,False,,Parameters reused,Successful,
+ETH,2025-08-31,2803,False,,Parameters reused,Successful,
+ETH,2025-09-01,2804,False,,Parameters reused,Successful,
+ETH,2025-09-02,2805,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-09-03,2806,False,,Parameters reused,Successful,
+ETH,2025-09-04,2807,False,,Parameters reused,Successful,
+ETH,2025-09-05,2808,False,,Parameters reused,Successful,
+ETH,2025-09-06,2809,False,,Parameters reused,Successful,
+ETH,2025-09-07,2810,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-09-08,2811,False,,Parameters reused,Successful,
+ETH,2025-09-09,2812,False,,Parameters reused,Successful,
+ETH,2025-09-10,2813,False,,Parameters reused,Successful,
+ETH,2025-09-11,2814,False,,Parameters reused,Successful,
+ETH,2025-09-12,2815,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-09-13,2816,False,,Parameters reused,Successful,
+ETH,2025-09-14,2817,False,,Parameters reused,Successful,
+ETH,2025-09-15,2818,False,,Parameters reused,Successful,
+ETH,2025-09-16,2819,False,,Parameters reused,Successful,
+ETH,2025-09-17,2820,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-09-18,2821,False,,Parameters reused,Successful,
+ETH,2025-09-19,2822,False,,Parameters reused,Successful,
+ETH,2025-09-20,2823,False,,Parameters reused,Successful,
+ETH,2025-09-21,2824,False,,Parameters reused,Successful,
+ETH,2025-09-22,2825,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-09-23,2826,False,,Parameters reused,Successful,
+ETH,2025-09-24,2827,False,,Parameters reused,Successful,
+ETH,2025-09-25,2828,False,,Parameters reused,Successful,
+ETH,2025-09-26,2829,False,,Parameters reused,Successful,
+ETH,2025-09-27,2830,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-09-28,2831,False,,Parameters reused,Successful,
+ETH,2025-09-29,2832,False,,Parameters reused,Successful,
+ETH,2025-09-30,2833,False,,Parameters reused,Successful,
+ETH,2025-10-01,2834,False,,Parameters reused,Successful,
+ETH,2025-10-02,2835,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-10-03,2836,False,,Parameters reused,Successful,
+ETH,2025-10-04,2837,False,,Parameters reused,Successful,
+ETH,2025-10-05,2838,False,,Parameters reused,Successful,
+ETH,2025-10-06,2839,False,,Parameters reused,Successful,
+ETH,2025-10-07,2840,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-10-08,2841,False,,Parameters reused,Successful,
+ETH,2025-10-09,2842,False,,Parameters reused,Successful,
+ETH,2025-10-10,2843,False,,Parameters reused,Successful,
+ETH,2025-10-11,2844,False,,Parameters reused,Successful,
+ETH,2025-10-12,2845,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-10-13,2846,False,,Parameters reused,Successful,
+ETH,2025-10-14,2847,False,,Parameters reused,Successful,
+ETH,2025-10-15,2848,False,,Parameters reused,Successful,
+ETH,2025-10-16,2849,False,,Parameters reused,Successful,
+ETH,2025-10-17,2850,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-10-18,2851,False,,Parameters reused,Successful,
+ETH,2025-10-19,2852,False,,Parameters reused,Successful,
+ETH,2025-10-20,2853,False,,Parameters reused,Successful,
+ETH,2025-10-21,2854,False,,Parameters reused,Successful,
+ETH,2025-10-22,2855,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-10-23,2856,False,,Parameters reused,Successful,
+ETH,2025-10-24,2857,False,,Parameters reused,Successful,
+ETH,2025-10-25,2858,False,,Parameters reused,Successful,
+ETH,2025-10-26,2859,False,,Parameters reused,Successful,
+ETH,2025-10-27,2860,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-10-28,2861,False,,Parameters reused,Successful,
+ETH,2025-10-29,2862,False,,Parameters reused,Successful,
+ETH,2025-10-30,2863,False,,Parameters reused,Successful,
+ETH,2025-10-31,2864,False,,Parameters reused,Successful,
+ETH,2025-11-01,2865,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-11-02,2866,False,,Parameters reused,Successful,
+ETH,2025-11-03,2867,False,,Parameters reused,Successful,
+ETH,2025-11-04,2868,False,,Parameters reused,Successful,
+ETH,2025-11-05,2869,False,,Parameters reused,Successful,
+ETH,2025-11-06,2870,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-11-07,2871,False,,Parameters reused,Successful,
+ETH,2025-11-08,2872,False,,Parameters reused,Successful,
+ETH,2025-11-09,2873,False,,Parameters reused,Successful,
+ETH,2025-11-10,2874,False,,Parameters reused,Successful,
+ETH,2025-11-11,2875,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-11-12,2876,False,,Parameters reused,Successful,
+ETH,2025-11-13,2877,False,,Parameters reused,Successful,
+ETH,2025-11-14,2878,False,,Parameters reused,Successful,
+ETH,2025-11-15,2879,False,,Parameters reused,Successful,
+ETH,2025-11-16,2880,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-11-17,2881,False,,Parameters reused,Successful,
+ETH,2025-11-18,2882,False,,Parameters reused,Successful,
+ETH,2025-11-19,2883,False,,Parameters reused,Successful,
+ETH,2025-11-20,2884,False,,Parameters reused,Successful,
+ETH,2025-11-21,2885,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-11-22,2886,False,,Parameters reused,Successful,
+ETH,2025-11-23,2887,False,,Parameters reused,Successful,
+ETH,2025-11-24,2888,False,,Parameters reused,Successful,
+ETH,2025-11-25,2889,False,,Parameters reused,Successful,
+ETH,2025-11-26,2890,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-11-27,2891,False,,Parameters reused,Successful,
+ETH,2025-11-28,2892,False,,Parameters reused,Successful,
+ETH,2025-11-29,2893,False,,Parameters reused,Successful,
+ETH,2025-11-30,2894,False,,Parameters reused,Successful,
+ETH,2025-12-01,2895,True,0.0,Converged,Successful,Optimization terminated successfully
+ETH,2025-12-02,2896,False,,Parameters reused,Successful,
+ETH,2025-12-03,2897,False,,Parameters reused,Successful,
+ETH,2025-12-04,2898,False,,Parameters reused,Successful,
+ETH,2025-12-05,2899,False,,Parameters reused,Successful,
+ETH,2025-12-06,2900,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-05-05,2320,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-05-06,2321,False,,Parameters reused,Successful,
+BNB,2024-05-07,2322,False,,Parameters reused,Successful,
+BNB,2024-05-08,2323,False,,Parameters reused,Successful,
+BNB,2024-05-09,2324,False,,Parameters reused,Successful,
+BNB,2024-05-10,2325,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-05-11,2326,False,,Parameters reused,Successful,
+BNB,2024-05-12,2327,False,,Parameters reused,Successful,
+BNB,2024-05-13,2328,False,,Parameters reused,Successful,
+BNB,2024-05-14,2329,False,,Parameters reused,Successful,
+BNB,2024-05-15,2330,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-05-16,2331,False,,Parameters reused,Successful,
+BNB,2024-05-17,2332,False,,Parameters reused,Successful,
+BNB,2024-05-18,2333,False,,Parameters reused,Successful,
+BNB,2024-05-19,2334,False,,Parameters reused,Successful,
+BNB,2024-05-20,2335,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-05-21,2336,False,,Parameters reused,Successful,
+BNB,2024-05-22,2337,False,,Parameters reused,Successful,
+BNB,2024-05-23,2338,False,,Parameters reused,Successful,
+BNB,2024-05-24,2339,False,,Parameters reused,Successful,
+BNB,2024-05-25,2340,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-05-26,2341,False,,Parameters reused,Successful,
+BNB,2024-05-27,2342,False,,Parameters reused,Successful,
+BNB,2024-05-28,2343,False,,Parameters reused,Successful,
+BNB,2024-05-29,2344,False,,Parameters reused,Successful,
+BNB,2024-05-30,2345,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-05-31,2346,False,,Parameters reused,Successful,
+BNB,2024-06-01,2347,False,,Parameters reused,Successful,
+BNB,2024-06-02,2348,False,,Parameters reused,Successful,
+BNB,2024-06-03,2349,False,,Parameters reused,Successful,
+BNB,2024-06-04,2350,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-06-05,2351,False,,Parameters reused,Successful,
+BNB,2024-06-06,2352,False,,Parameters reused,Successful,
+BNB,2024-06-07,2353,False,,Parameters reused,Successful,
+BNB,2024-06-08,2354,False,,Parameters reused,Successful,
+BNB,2024-06-09,2355,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-06-10,2356,False,,Parameters reused,Successful,
+BNB,2024-06-11,2357,False,,Parameters reused,Successful,
+BNB,2024-06-12,2358,False,,Parameters reused,Successful,
+BNB,2024-06-13,2359,False,,Parameters reused,Successful,
+BNB,2024-06-14,2360,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-06-15,2361,False,,Parameters reused,Successful,
+BNB,2024-06-16,2362,False,,Parameters reused,Successful,
+BNB,2024-06-17,2363,False,,Parameters reused,Successful,
+BNB,2024-06-18,2364,False,,Parameters reused,Successful,
+BNB,2024-06-19,2365,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-06-20,2366,False,,Parameters reused,Successful,
+BNB,2024-06-21,2367,False,,Parameters reused,Successful,
+BNB,2024-06-22,2368,False,,Parameters reused,Successful,
+BNB,2024-06-23,2369,False,,Parameters reused,Successful,
+BNB,2024-06-24,2370,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-06-25,2371,False,,Parameters reused,Successful,
+BNB,2024-06-26,2372,False,,Parameters reused,Successful,
+BNB,2024-06-27,2373,False,,Parameters reused,Successful,
+BNB,2024-06-28,2374,False,,Parameters reused,Successful,
+BNB,2024-06-29,2375,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-06-30,2376,False,,Parameters reused,Successful,
+BNB,2024-07-01,2377,False,,Parameters reused,Successful,
+BNB,2024-07-02,2378,False,,Parameters reused,Successful,
+BNB,2024-07-03,2379,False,,Parameters reused,Successful,
+BNB,2024-07-04,2380,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-07-05,2381,False,,Parameters reused,Successful,
+BNB,2024-07-06,2382,False,,Parameters reused,Successful,
+BNB,2024-07-07,2383,False,,Parameters reused,Successful,
+BNB,2024-07-08,2384,False,,Parameters reused,Successful,
+BNB,2024-07-09,2385,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-07-10,2386,False,,Parameters reused,Successful,
+BNB,2024-07-11,2387,False,,Parameters reused,Successful,
+BNB,2024-07-12,2388,False,,Parameters reused,Successful,
+BNB,2024-07-13,2389,False,,Parameters reused,Successful,
+BNB,2024-07-14,2390,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-07-15,2391,False,,Parameters reused,Successful,
+BNB,2024-07-16,2392,False,,Parameters reused,Successful,
+BNB,2024-07-17,2393,False,,Parameters reused,Successful,
+BNB,2024-07-18,2394,False,,Parameters reused,Successful,
+BNB,2024-07-19,2395,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-07-20,2396,False,,Parameters reused,Successful,
+BNB,2024-07-21,2397,False,,Parameters reused,Successful,
+BNB,2024-07-22,2398,False,,Parameters reused,Successful,
+BNB,2024-07-23,2399,False,,Parameters reused,Successful,
+BNB,2024-07-24,2400,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-07-25,2401,False,,Parameters reused,Successful,
+BNB,2024-07-26,2402,False,,Parameters reused,Successful,
+BNB,2024-07-27,2403,False,,Parameters reused,Successful,
+BNB,2024-07-28,2404,False,,Parameters reused,Successful,
+BNB,2024-07-29,2405,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-07-30,2406,False,,Parameters reused,Successful,
+BNB,2024-07-31,2407,False,,Parameters reused,Successful,
+BNB,2024-08-01,2408,False,,Parameters reused,Successful,
+BNB,2024-08-02,2409,False,,Parameters reused,Successful,
+BNB,2024-08-03,2410,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-08-04,2411,False,,Parameters reused,Successful,
+BNB,2024-08-05,2412,False,,Parameters reused,Successful,
+BNB,2024-08-06,2413,False,,Parameters reused,Successful,
+BNB,2024-08-07,2414,False,,Parameters reused,Successful,
+BNB,2024-08-08,2415,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-08-09,2416,False,,Parameters reused,Successful,
+BNB,2024-08-10,2417,False,,Parameters reused,Successful,
+BNB,2024-08-11,2418,False,,Parameters reused,Successful,
+BNB,2024-08-12,2419,False,,Parameters reused,Successful,
+BNB,2024-08-13,2420,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-08-14,2421,False,,Parameters reused,Successful,
+BNB,2024-08-15,2422,False,,Parameters reused,Successful,
+BNB,2024-08-16,2423,False,,Parameters reused,Successful,
+BNB,2024-08-17,2424,False,,Parameters reused,Successful,
+BNB,2024-08-18,2425,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-08-19,2426,False,,Parameters reused,Successful,
+BNB,2024-08-20,2427,False,,Parameters reused,Successful,
+BNB,2024-08-21,2428,False,,Parameters reused,Successful,
+BNB,2024-08-22,2429,False,,Parameters reused,Successful,
+BNB,2024-08-23,2430,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-08-24,2431,False,,Parameters reused,Successful,
+BNB,2024-08-25,2432,False,,Parameters reused,Successful,
+BNB,2024-08-26,2433,False,,Parameters reused,Successful,
+BNB,2024-08-27,2434,False,,Parameters reused,Successful,
+BNB,2024-08-28,2435,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-08-29,2436,False,,Parameters reused,Successful,
+BNB,2024-08-30,2437,False,,Parameters reused,Successful,
+BNB,2024-08-31,2438,False,,Parameters reused,Successful,
+BNB,2024-09-01,2439,False,,Parameters reused,Successful,
+BNB,2024-09-02,2440,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-09-03,2441,False,,Parameters reused,Successful,
+BNB,2024-09-04,2442,False,,Parameters reused,Successful,
+BNB,2024-09-05,2443,False,,Parameters reused,Successful,
+BNB,2024-09-06,2444,False,,Parameters reused,Successful,
+BNB,2024-09-07,2445,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-09-08,2446,False,,Parameters reused,Successful,
+BNB,2024-09-09,2447,False,,Parameters reused,Successful,
+BNB,2024-09-10,2448,False,,Parameters reused,Successful,
+BNB,2024-09-11,2449,False,,Parameters reused,Successful,
+BNB,2024-09-12,2450,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-09-13,2451,False,,Parameters reused,Successful,
+BNB,2024-09-14,2452,False,,Parameters reused,Successful,
+BNB,2024-09-15,2453,False,,Parameters reused,Successful,
+BNB,2024-09-16,2454,False,,Parameters reused,Successful,
+BNB,2024-09-17,2455,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-09-18,2456,False,,Parameters reused,Successful,
+BNB,2024-09-19,2457,False,,Parameters reused,Successful,
+BNB,2024-09-20,2458,False,,Parameters reused,Successful,
+BNB,2024-09-21,2459,False,,Parameters reused,Successful,
+BNB,2024-09-22,2460,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-09-23,2461,False,,Parameters reused,Successful,
+BNB,2024-09-24,2462,False,,Parameters reused,Successful,
+BNB,2024-09-25,2463,False,,Parameters reused,Successful,
+BNB,2024-09-26,2464,False,,Parameters reused,Successful,
+BNB,2024-09-27,2465,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-09-28,2466,False,,Parameters reused,Successful,
+BNB,2024-09-29,2467,False,,Parameters reused,Successful,
+BNB,2024-09-30,2468,False,,Parameters reused,Successful,
+BNB,2024-10-01,2469,False,,Parameters reused,Successful,
+BNB,2024-10-02,2470,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-10-03,2471,False,,Parameters reused,Successful,
+BNB,2024-10-04,2472,False,,Parameters reused,Successful,
+BNB,2024-10-05,2473,False,,Parameters reused,Successful,
+BNB,2024-10-06,2474,False,,Parameters reused,Successful,
+BNB,2024-10-07,2475,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-10-08,2476,False,,Parameters reused,Successful,
+BNB,2024-10-09,2477,False,,Parameters reused,Successful,
+BNB,2024-10-10,2478,False,,Parameters reused,Successful,
+BNB,2024-10-11,2479,False,,Parameters reused,Successful,
+BNB,2024-10-12,2480,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-10-13,2481,False,,Parameters reused,Successful,
+BNB,2024-10-14,2482,False,,Parameters reused,Successful,
+BNB,2024-10-15,2483,False,,Parameters reused,Successful,
+BNB,2024-10-16,2484,False,,Parameters reused,Successful,
+BNB,2024-10-17,2485,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-10-18,2486,False,,Parameters reused,Successful,
+BNB,2024-10-19,2487,False,,Parameters reused,Successful,
+BNB,2024-10-20,2488,False,,Parameters reused,Successful,
+BNB,2024-10-21,2489,False,,Parameters reused,Successful,
+BNB,2024-10-22,2490,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-10-23,2491,False,,Parameters reused,Successful,
+BNB,2024-10-24,2492,False,,Parameters reused,Successful,
+BNB,2024-10-25,2493,False,,Parameters reused,Successful,
+BNB,2024-10-26,2494,False,,Parameters reused,Successful,
+BNB,2024-10-27,2495,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-10-28,2496,False,,Parameters reused,Successful,
+BNB,2024-10-29,2497,False,,Parameters reused,Successful,
+BNB,2024-10-30,2498,False,,Parameters reused,Successful,
+BNB,2024-10-31,2499,False,,Parameters reused,Successful,
+BNB,2024-11-01,2500,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-11-02,2501,False,,Parameters reused,Successful,
+BNB,2024-11-03,2502,False,,Parameters reused,Successful,
+BNB,2024-11-04,2503,False,,Parameters reused,Successful,
+BNB,2024-11-05,2504,False,,Parameters reused,Successful,
+BNB,2024-11-06,2505,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-11-07,2506,False,,Parameters reused,Successful,
+BNB,2024-11-08,2507,False,,Parameters reused,Successful,
+BNB,2024-11-09,2508,False,,Parameters reused,Successful,
+BNB,2024-11-10,2509,False,,Parameters reused,Successful,
+BNB,2024-11-11,2510,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-11-12,2511,False,,Parameters reused,Successful,
+BNB,2024-11-13,2512,False,,Parameters reused,Successful,
+BNB,2024-11-14,2513,False,,Parameters reused,Successful,
+BNB,2024-11-15,2514,False,,Parameters reused,Successful,
+BNB,2024-11-16,2515,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-11-17,2516,False,,Parameters reused,Successful,
+BNB,2024-11-18,2517,False,,Parameters reused,Successful,
+BNB,2024-11-19,2518,False,,Parameters reused,Successful,
+BNB,2024-11-20,2519,False,,Parameters reused,Successful,
+BNB,2024-11-21,2520,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-11-22,2521,False,,Parameters reused,Successful,
+BNB,2024-11-23,2522,False,,Parameters reused,Successful,
+BNB,2024-11-24,2523,False,,Parameters reused,Successful,
+BNB,2024-11-25,2524,False,,Parameters reused,Successful,
+BNB,2024-11-26,2525,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-11-27,2526,False,,Parameters reused,Successful,
+BNB,2024-11-28,2527,False,,Parameters reused,Successful,
+BNB,2024-11-29,2528,False,,Parameters reused,Successful,
+BNB,2024-11-30,2529,False,,Parameters reused,Successful,
+BNB,2024-12-01,2530,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-12-02,2531,False,,Parameters reused,Successful,
+BNB,2024-12-03,2532,False,,Parameters reused,Successful,
+BNB,2024-12-04,2533,False,,Parameters reused,Successful,
+BNB,2024-12-05,2534,False,,Parameters reused,Successful,
+BNB,2024-12-06,2535,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-12-07,2536,False,,Parameters reused,Successful,
+BNB,2024-12-08,2537,False,,Parameters reused,Successful,
+BNB,2024-12-09,2538,False,,Parameters reused,Successful,
+BNB,2024-12-10,2539,False,,Parameters reused,Successful,
+BNB,2024-12-11,2540,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-12-12,2541,False,,Parameters reused,Successful,
+BNB,2024-12-13,2542,False,,Parameters reused,Successful,
+BNB,2024-12-14,2543,False,,Parameters reused,Successful,
+BNB,2024-12-15,2544,False,,Parameters reused,Successful,
+BNB,2024-12-16,2545,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-12-17,2546,False,,Parameters reused,Successful,
+BNB,2024-12-18,2547,False,,Parameters reused,Successful,
+BNB,2024-12-19,2548,False,,Parameters reused,Successful,
+BNB,2024-12-20,2549,False,,Parameters reused,Successful,
+BNB,2024-12-21,2550,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-12-22,2551,False,,Parameters reused,Successful,
+BNB,2024-12-23,2552,False,,Parameters reused,Successful,
+BNB,2024-12-24,2553,False,,Parameters reused,Successful,
+BNB,2024-12-25,2554,False,,Parameters reused,Successful,
+BNB,2024-12-26,2555,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2024-12-27,2556,False,,Parameters reused,Successful,
+BNB,2024-12-28,2557,False,,Parameters reused,Successful,
+BNB,2024-12-29,2558,False,,Parameters reused,Successful,
+BNB,2024-12-30,2559,False,,Parameters reused,Successful,
+BNB,2024-12-31,2560,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-01-01,2561,False,,Parameters reused,Successful,
+BNB,2025-01-02,2562,False,,Parameters reused,Successful,
+BNB,2025-01-03,2563,False,,Parameters reused,Successful,
+BNB,2025-01-04,2564,False,,Parameters reused,Successful,
+BNB,2025-01-05,2565,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-01-06,2566,False,,Parameters reused,Successful,
+BNB,2025-01-07,2567,False,,Parameters reused,Successful,
+BNB,2025-01-08,2568,False,,Parameters reused,Successful,
+BNB,2025-01-09,2569,False,,Parameters reused,Successful,
+BNB,2025-01-10,2570,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-01-11,2571,False,,Parameters reused,Successful,
+BNB,2025-01-12,2572,False,,Parameters reused,Successful,
+BNB,2025-01-13,2573,False,,Parameters reused,Successful,
+BNB,2025-01-14,2574,False,,Parameters reused,Successful,
+BNB,2025-01-15,2575,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-01-16,2576,False,,Parameters reused,Successful,
+BNB,2025-01-17,2577,False,,Parameters reused,Successful,
+BNB,2025-01-18,2578,False,,Parameters reused,Successful,
+BNB,2025-01-19,2579,False,,Parameters reused,Successful,
+BNB,2025-01-20,2580,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-01-21,2581,False,,Parameters reused,Successful,
+BNB,2025-01-22,2582,False,,Parameters reused,Successful,
+BNB,2025-01-23,2583,False,,Parameters reused,Successful,
+BNB,2025-01-24,2584,False,,Parameters reused,Successful,
+BNB,2025-01-25,2585,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-01-26,2586,False,,Parameters reused,Successful,
+BNB,2025-01-27,2587,False,,Parameters reused,Successful,
+BNB,2025-01-28,2588,False,,Parameters reused,Successful,
+BNB,2025-01-29,2589,False,,Parameters reused,Successful,
+BNB,2025-01-30,2590,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-01-31,2591,False,,Parameters reused,Successful,
+BNB,2025-02-01,2592,False,,Parameters reused,Successful,
+BNB,2025-02-02,2593,False,,Parameters reused,Successful,
+BNB,2025-02-03,2594,False,,Parameters reused,Successful,
+BNB,2025-02-04,2595,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-02-05,2596,False,,Parameters reused,Successful,
+BNB,2025-02-06,2597,False,,Parameters reused,Successful,
+BNB,2025-02-07,2598,False,,Parameters reused,Successful,
+BNB,2025-02-08,2599,False,,Parameters reused,Successful,
+BNB,2025-02-09,2600,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-02-10,2601,False,,Parameters reused,Successful,
+BNB,2025-02-11,2602,False,,Parameters reused,Successful,
+BNB,2025-02-12,2603,False,,Parameters reused,Successful,
+BNB,2025-02-13,2604,False,,Parameters reused,Successful,
+BNB,2025-02-14,2605,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-02-15,2606,False,,Parameters reused,Successful,
+BNB,2025-02-16,2607,False,,Parameters reused,Successful,
+BNB,2025-02-17,2608,False,,Parameters reused,Successful,
+BNB,2025-02-18,2609,False,,Parameters reused,Successful,
+BNB,2025-02-19,2610,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-02-20,2611,False,,Parameters reused,Successful,
+BNB,2025-02-21,2612,False,,Parameters reused,Successful,
+BNB,2025-02-22,2613,False,,Parameters reused,Successful,
+BNB,2025-02-23,2614,False,,Parameters reused,Successful,
+BNB,2025-02-24,2615,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-02-25,2616,False,,Parameters reused,Successful,
+BNB,2025-02-26,2617,False,,Parameters reused,Successful,
+BNB,2025-02-27,2618,False,,Parameters reused,Successful,
+BNB,2025-02-28,2619,False,,Parameters reused,Successful,
+BNB,2025-03-01,2620,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-03-02,2621,False,,Parameters reused,Successful,
+BNB,2025-03-03,2622,False,,Parameters reused,Successful,
+BNB,2025-03-04,2623,False,,Parameters reused,Successful,
+BNB,2025-03-05,2624,False,,Parameters reused,Successful,
+BNB,2025-03-06,2625,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-03-07,2626,False,,Parameters reused,Successful,
+BNB,2025-03-08,2627,False,,Parameters reused,Successful,
+BNB,2025-03-09,2628,False,,Parameters reused,Successful,
+BNB,2025-03-10,2629,False,,Parameters reused,Successful,
+BNB,2025-03-11,2630,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-03-12,2631,False,,Parameters reused,Successful,
+BNB,2025-03-13,2632,False,,Parameters reused,Successful,
+BNB,2025-03-14,2633,False,,Parameters reused,Successful,
+BNB,2025-03-15,2634,False,,Parameters reused,Successful,
+BNB,2025-03-16,2635,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-03-17,2636,False,,Parameters reused,Successful,
+BNB,2025-03-18,2637,False,,Parameters reused,Successful,
+BNB,2025-03-19,2638,False,,Parameters reused,Successful,
+BNB,2025-03-20,2639,False,,Parameters reused,Successful,
+BNB,2025-03-21,2640,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-03-22,2641,False,,Parameters reused,Successful,
+BNB,2025-03-23,2642,False,,Parameters reused,Successful,
+BNB,2025-03-24,2643,False,,Parameters reused,Successful,
+BNB,2025-03-25,2644,False,,Parameters reused,Successful,
+BNB,2025-03-26,2645,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-03-27,2646,False,,Parameters reused,Successful,
+BNB,2025-03-28,2647,False,,Parameters reused,Successful,
+BNB,2025-03-29,2648,False,,Parameters reused,Successful,
+BNB,2025-03-30,2649,False,,Parameters reused,Successful,
+BNB,2025-03-31,2650,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-04-01,2651,False,,Parameters reused,Successful,
+BNB,2025-04-02,2652,False,,Parameters reused,Successful,
+BNB,2025-04-03,2653,False,,Parameters reused,Successful,
+BNB,2025-04-04,2654,False,,Parameters reused,Successful,
+BNB,2025-04-05,2655,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-04-06,2656,False,,Parameters reused,Successful,
+BNB,2025-04-07,2657,False,,Parameters reused,Successful,
+BNB,2025-04-08,2658,False,,Parameters reused,Successful,
+BNB,2025-04-09,2659,False,,Parameters reused,Successful,
+BNB,2025-04-10,2660,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-04-11,2661,False,,Parameters reused,Successful,
+BNB,2025-04-12,2662,False,,Parameters reused,Successful,
+BNB,2025-04-13,2663,False,,Parameters reused,Successful,
+BNB,2025-04-14,2664,False,,Parameters reused,Successful,
+BNB,2025-04-15,2665,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-04-16,2666,False,,Parameters reused,Successful,
+BNB,2025-04-17,2667,False,,Parameters reused,Successful,
+BNB,2025-04-18,2668,False,,Parameters reused,Successful,
+BNB,2025-04-19,2669,False,,Parameters reused,Successful,
+BNB,2025-04-20,2670,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-04-21,2671,False,,Parameters reused,Successful,
+BNB,2025-04-22,2672,False,,Parameters reused,Successful,
+BNB,2025-04-23,2673,False,,Parameters reused,Successful,
+BNB,2025-04-24,2674,False,,Parameters reused,Successful,
+BNB,2025-04-25,2675,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-04-26,2676,False,,Parameters reused,Successful,
+BNB,2025-04-27,2677,False,,Parameters reused,Successful,
+BNB,2025-04-28,2678,False,,Parameters reused,Successful,
+BNB,2025-04-29,2679,False,,Parameters reused,Successful,
+BNB,2025-04-30,2680,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-05-01,2681,False,,Parameters reused,Successful,
+BNB,2025-05-02,2682,False,,Parameters reused,Successful,
+BNB,2025-05-03,2683,False,,Parameters reused,Successful,
+BNB,2025-05-04,2684,False,,Parameters reused,Successful,
+BNB,2025-05-05,2685,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-05-06,2686,False,,Parameters reused,Successful,
+BNB,2025-05-07,2687,False,,Parameters reused,Successful,
+BNB,2025-05-08,2688,False,,Parameters reused,Successful,
+BNB,2025-05-09,2689,False,,Parameters reused,Successful,
+BNB,2025-05-10,2690,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-05-11,2691,False,,Parameters reused,Successful,
+BNB,2025-05-12,2692,False,,Parameters reused,Successful,
+BNB,2025-05-13,2693,False,,Parameters reused,Successful,
+BNB,2025-05-14,2694,False,,Parameters reused,Successful,
+BNB,2025-05-15,2695,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-05-16,2696,False,,Parameters reused,Successful,
+BNB,2025-05-17,2697,False,,Parameters reused,Successful,
+BNB,2025-05-18,2698,False,,Parameters reused,Successful,
+BNB,2025-05-19,2699,False,,Parameters reused,Successful,
+BNB,2025-05-20,2700,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-05-21,2701,False,,Parameters reused,Successful,
+BNB,2025-05-22,2702,False,,Parameters reused,Successful,
+BNB,2025-05-23,2703,False,,Parameters reused,Successful,
+BNB,2025-05-24,2704,False,,Parameters reused,Successful,
+BNB,2025-05-25,2705,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-05-26,2706,False,,Parameters reused,Successful,
+BNB,2025-05-27,2707,False,,Parameters reused,Successful,
+BNB,2025-05-28,2708,False,,Parameters reused,Successful,
+BNB,2025-05-29,2709,False,,Parameters reused,Successful,
+BNB,2025-05-30,2710,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-05-31,2711,False,,Parameters reused,Successful,
+BNB,2025-06-01,2712,False,,Parameters reused,Successful,
+BNB,2025-06-02,2713,False,,Parameters reused,Successful,
+BNB,2025-06-03,2714,False,,Parameters reused,Successful,
+BNB,2025-06-04,2715,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-06-05,2716,False,,Parameters reused,Successful,
+BNB,2025-06-06,2717,False,,Parameters reused,Successful,
+BNB,2025-06-07,2718,False,,Parameters reused,Successful,
+BNB,2025-06-08,2719,False,,Parameters reused,Successful,
+BNB,2025-06-09,2720,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-06-10,2721,False,,Parameters reused,Successful,
+BNB,2025-06-11,2722,False,,Parameters reused,Successful,
+BNB,2025-06-12,2723,False,,Parameters reused,Successful,
+BNB,2025-06-13,2724,False,,Parameters reused,Successful,
+BNB,2025-06-14,2725,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-06-15,2726,False,,Parameters reused,Successful,
+BNB,2025-06-16,2727,False,,Parameters reused,Successful,
+BNB,2025-06-17,2728,False,,Parameters reused,Successful,
+BNB,2025-06-18,2729,False,,Parameters reused,Successful,
+BNB,2025-06-19,2730,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-06-20,2731,False,,Parameters reused,Successful,
+BNB,2025-06-21,2732,False,,Parameters reused,Successful,
+BNB,2025-06-22,2733,False,,Parameters reused,Successful,
+BNB,2025-06-23,2734,False,,Parameters reused,Successful,
+BNB,2025-06-24,2735,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-06-25,2736,False,,Parameters reused,Successful,
+BNB,2025-06-26,2737,False,,Parameters reused,Successful,
+BNB,2025-06-27,2738,False,,Parameters reused,Successful,
+BNB,2025-06-28,2739,False,,Parameters reused,Successful,
+BNB,2025-06-29,2740,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-06-30,2741,False,,Parameters reused,Successful,
+BNB,2025-07-01,2742,False,,Parameters reused,Successful,
+BNB,2025-07-02,2743,False,,Parameters reused,Successful,
+BNB,2025-07-03,2744,False,,Parameters reused,Successful,
+BNB,2025-07-04,2745,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-07-05,2746,False,,Parameters reused,Successful,
+BNB,2025-07-06,2747,False,,Parameters reused,Successful,
+BNB,2025-07-07,2748,False,,Parameters reused,Successful,
+BNB,2025-07-08,2749,False,,Parameters reused,Successful,
+BNB,2025-07-09,2750,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-07-10,2751,False,,Parameters reused,Successful,
+BNB,2025-07-11,2752,False,,Parameters reused,Successful,
+BNB,2025-07-12,2753,False,,Parameters reused,Successful,
+BNB,2025-07-13,2754,False,,Parameters reused,Successful,
+BNB,2025-07-14,2755,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-07-15,2756,False,,Parameters reused,Successful,
+BNB,2025-07-16,2757,False,,Parameters reused,Successful,
+BNB,2025-07-17,2758,False,,Parameters reused,Successful,
+BNB,2025-07-18,2759,False,,Parameters reused,Successful,
+BNB,2025-07-19,2760,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-07-20,2761,False,,Parameters reused,Successful,
+BNB,2025-07-21,2762,False,,Parameters reused,Successful,
+BNB,2025-07-22,2763,False,,Parameters reused,Successful,
+BNB,2025-07-23,2764,False,,Parameters reused,Successful,
+BNB,2025-07-24,2765,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-07-25,2766,False,,Parameters reused,Successful,
+BNB,2025-07-26,2767,False,,Parameters reused,Successful,
+BNB,2025-07-27,2768,False,,Parameters reused,Successful,
+BNB,2025-07-28,2769,False,,Parameters reused,Successful,
+BNB,2025-07-29,2770,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-07-30,2771,False,,Parameters reused,Successful,
+BNB,2025-07-31,2772,False,,Parameters reused,Successful,
+BNB,2025-08-01,2773,False,,Parameters reused,Successful,
+BNB,2025-08-02,2774,False,,Parameters reused,Successful,
+BNB,2025-08-03,2775,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-08-04,2776,False,,Parameters reused,Successful,
+BNB,2025-08-05,2777,False,,Parameters reused,Successful,
+BNB,2025-08-06,2778,False,,Parameters reused,Successful,
+BNB,2025-08-07,2779,False,,Parameters reused,Successful,
+BNB,2025-08-08,2780,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-08-09,2781,False,,Parameters reused,Successful,
+BNB,2025-08-10,2782,False,,Parameters reused,Successful,
+BNB,2025-08-11,2783,False,,Parameters reused,Successful,
+BNB,2025-08-12,2784,False,,Parameters reused,Successful,
+BNB,2025-08-13,2785,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-08-14,2786,False,,Parameters reused,Successful,
+BNB,2025-08-15,2787,False,,Parameters reused,Successful,
+BNB,2025-08-16,2788,False,,Parameters reused,Successful,
+BNB,2025-08-17,2789,False,,Parameters reused,Successful,
+BNB,2025-08-18,2790,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-08-19,2791,False,,Parameters reused,Successful,
+BNB,2025-08-20,2792,False,,Parameters reused,Successful,
+BNB,2025-08-21,2793,False,,Parameters reused,Successful,
+BNB,2025-08-22,2794,False,,Parameters reused,Successful,
+BNB,2025-08-23,2795,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-08-24,2796,False,,Parameters reused,Successful,
+BNB,2025-08-25,2797,False,,Parameters reused,Successful,
+BNB,2025-08-26,2798,False,,Parameters reused,Successful,
+BNB,2025-08-27,2799,False,,Parameters reused,Successful,
+BNB,2025-08-28,2800,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-08-29,2801,False,,Parameters reused,Successful,
+BNB,2025-08-30,2802,False,,Parameters reused,Successful,
+BNB,2025-08-31,2803,False,,Parameters reused,Successful,
+BNB,2025-09-01,2804,False,,Parameters reused,Successful,
+BNB,2025-09-02,2805,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-09-03,2806,False,,Parameters reused,Successful,
+BNB,2025-09-04,2807,False,,Parameters reused,Successful,
+BNB,2025-09-05,2808,False,,Parameters reused,Successful,
+BNB,2025-09-06,2809,False,,Parameters reused,Successful,
+BNB,2025-09-07,2810,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-09-08,2811,False,,Parameters reused,Successful,
+BNB,2025-09-09,2812,False,,Parameters reused,Successful,
+BNB,2025-09-10,2813,False,,Parameters reused,Successful,
+BNB,2025-09-11,2814,False,,Parameters reused,Successful,
+BNB,2025-09-12,2815,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-09-13,2816,False,,Parameters reused,Successful,
+BNB,2025-09-14,2817,False,,Parameters reused,Successful,
+BNB,2025-09-15,2818,False,,Parameters reused,Successful,
+BNB,2025-09-16,2819,False,,Parameters reused,Successful,
+BNB,2025-09-17,2820,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-09-18,2821,False,,Parameters reused,Successful,
+BNB,2025-09-19,2822,False,,Parameters reused,Successful,
+BNB,2025-09-20,2823,False,,Parameters reused,Successful,
+BNB,2025-09-21,2824,False,,Parameters reused,Successful,
+BNB,2025-09-22,2825,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-09-23,2826,False,,Parameters reused,Successful,
+BNB,2025-09-24,2827,False,,Parameters reused,Successful,
+BNB,2025-09-25,2828,False,,Parameters reused,Successful,
+BNB,2025-09-26,2829,False,,Parameters reused,Successful,
+BNB,2025-09-27,2830,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-09-28,2831,False,,Parameters reused,Successful,
+BNB,2025-09-29,2832,False,,Parameters reused,Successful,
+BNB,2025-09-30,2833,False,,Parameters reused,Successful,
+BNB,2025-10-01,2834,False,,Parameters reused,Successful,
+BNB,2025-10-02,2835,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-10-03,2836,False,,Parameters reused,Successful,
+BNB,2025-10-04,2837,False,,Parameters reused,Successful,
+BNB,2025-10-05,2838,False,,Parameters reused,Successful,
+BNB,2025-10-06,2839,False,,Parameters reused,Successful,
+BNB,2025-10-07,2840,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-10-08,2841,False,,Parameters reused,Successful,
+BNB,2025-10-09,2842,False,,Parameters reused,Successful,
+BNB,2025-10-10,2843,False,,Parameters reused,Successful,
+BNB,2025-10-11,2844,False,,Parameters reused,Successful,
+BNB,2025-10-12,2845,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-10-13,2846,False,,Parameters reused,Successful,
+BNB,2025-10-14,2847,False,,Parameters reused,Successful,
+BNB,2025-10-15,2848,False,,Parameters reused,Successful,
+BNB,2025-10-16,2849,False,,Parameters reused,Successful,
+BNB,2025-10-17,2850,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-10-18,2851,False,,Parameters reused,Successful,
+BNB,2025-10-19,2852,False,,Parameters reused,Successful,
+BNB,2025-10-20,2853,False,,Parameters reused,Successful,
+BNB,2025-10-21,2854,False,,Parameters reused,Successful,
+BNB,2025-10-22,2855,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-10-23,2856,False,,Parameters reused,Successful,
+BNB,2025-10-24,2857,False,,Parameters reused,Successful,
+BNB,2025-10-25,2858,False,,Parameters reused,Successful,
+BNB,2025-10-26,2859,False,,Parameters reused,Successful,
+BNB,2025-10-27,2860,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-10-28,2861,False,,Parameters reused,Successful,
+BNB,2025-10-29,2862,False,,Parameters reused,Successful,
+BNB,2025-10-30,2863,False,,Parameters reused,Successful,
+BNB,2025-10-31,2864,False,,Parameters reused,Successful,
+BNB,2025-11-01,2865,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-11-02,2866,False,,Parameters reused,Successful,
+BNB,2025-11-03,2867,False,,Parameters reused,Successful,
+BNB,2025-11-04,2868,False,,Parameters reused,Successful,
+BNB,2025-11-05,2869,False,,Parameters reused,Successful,
+BNB,2025-11-06,2870,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-11-07,2871,False,,Parameters reused,Successful,
+BNB,2025-11-08,2872,False,,Parameters reused,Successful,
+BNB,2025-11-09,2873,False,,Parameters reused,Successful,
+BNB,2025-11-10,2874,False,,Parameters reused,Successful,
+BNB,2025-11-11,2875,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-11-12,2876,False,,Parameters reused,Successful,
+BNB,2025-11-13,2877,False,,Parameters reused,Successful,
+BNB,2025-11-14,2878,False,,Parameters reused,Successful,
+BNB,2025-11-15,2879,False,,Parameters reused,Successful,
+BNB,2025-11-16,2880,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-11-17,2881,False,,Parameters reused,Successful,
+BNB,2025-11-18,2882,False,,Parameters reused,Successful,
+BNB,2025-11-19,2883,False,,Parameters reused,Successful,
+BNB,2025-11-20,2884,False,,Parameters reused,Successful,
+BNB,2025-11-21,2885,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-11-22,2886,False,,Parameters reused,Successful,
+BNB,2025-11-23,2887,False,,Parameters reused,Successful,
+BNB,2025-11-24,2888,False,,Parameters reused,Successful,
+BNB,2025-11-25,2889,False,,Parameters reused,Successful,
+BNB,2025-11-26,2890,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-11-27,2891,False,,Parameters reused,Successful,
+BNB,2025-11-28,2892,False,,Parameters reused,Successful,
+BNB,2025-11-29,2893,False,,Parameters reused,Successful,
+BNB,2025-11-30,2894,False,,Parameters reused,Successful,
+BNB,2025-12-01,2895,True,0.0,Converged,Successful,Optimization terminated successfully
+BNB,2025-12-02,2896,False,,Parameters reused,Successful,
+BNB,2025-12-03,2897,False,,Parameters reused,Successful,
+BNB,2025-12-04,2898,False,,Parameters reused,Successful,
+BNB,2025-12-05,2899,False,,Parameters reused,Successful,
+BNB,2025-12-06,2900,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-05-05,2320,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-05-06,2321,False,,Parameters reused,Successful,
+XRP,2024-05-07,2322,False,,Parameters reused,Successful,
+XRP,2024-05-08,2323,False,,Parameters reused,Successful,
+XRP,2024-05-09,2324,False,,Parameters reused,Successful,
+XRP,2024-05-10,2325,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-05-11,2326,False,,Parameters reused,Successful,
+XRP,2024-05-12,2327,False,,Parameters reused,Successful,
+XRP,2024-05-13,2328,False,,Parameters reused,Successful,
+XRP,2024-05-14,2329,False,,Parameters reused,Successful,
+XRP,2024-05-15,2330,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-05-16,2331,False,,Parameters reused,Successful,
+XRP,2024-05-17,2332,False,,Parameters reused,Successful,
+XRP,2024-05-18,2333,False,,Parameters reused,Successful,
+XRP,2024-05-19,2334,False,,Parameters reused,Successful,
+XRP,2024-05-20,2335,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-05-21,2336,False,,Parameters reused,Successful,
+XRP,2024-05-22,2337,False,,Parameters reused,Successful,
+XRP,2024-05-23,2338,False,,Parameters reused,Successful,
+XRP,2024-05-24,2339,False,,Parameters reused,Successful,
+XRP,2024-05-25,2340,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-05-26,2341,False,,Parameters reused,Successful,
+XRP,2024-05-27,2342,False,,Parameters reused,Successful,
+XRP,2024-05-28,2343,False,,Parameters reused,Successful,
+XRP,2024-05-29,2344,False,,Parameters reused,Successful,
+XRP,2024-05-30,2345,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-05-31,2346,False,,Parameters reused,Successful,
+XRP,2024-06-01,2347,False,,Parameters reused,Successful,
+XRP,2024-06-02,2348,False,,Parameters reused,Successful,
+XRP,2024-06-03,2349,False,,Parameters reused,Successful,
+XRP,2024-06-04,2350,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-06-05,2351,False,,Parameters reused,Successful,
+XRP,2024-06-06,2352,False,,Parameters reused,Successful,
+XRP,2024-06-07,2353,False,,Parameters reused,Successful,
+XRP,2024-06-08,2354,False,,Parameters reused,Successful,
+XRP,2024-06-09,2355,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-06-10,2356,False,,Parameters reused,Successful,
+XRP,2024-06-11,2357,False,,Parameters reused,Successful,
+XRP,2024-06-12,2358,False,,Parameters reused,Successful,
+XRP,2024-06-13,2359,False,,Parameters reused,Successful,
+XRP,2024-06-14,2360,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-06-15,2361,False,,Parameters reused,Successful,
+XRP,2024-06-16,2362,False,,Parameters reused,Successful,
+XRP,2024-06-17,2363,False,,Parameters reused,Successful,
+XRP,2024-06-18,2364,False,,Parameters reused,Successful,
+XRP,2024-06-19,2365,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-06-20,2366,False,,Parameters reused,Successful,
+XRP,2024-06-21,2367,False,,Parameters reused,Successful,
+XRP,2024-06-22,2368,False,,Parameters reused,Successful,
+XRP,2024-06-23,2369,False,,Parameters reused,Successful,
+XRP,2024-06-24,2370,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-06-25,2371,False,,Parameters reused,Successful,
+XRP,2024-06-26,2372,False,,Parameters reused,Successful,
+XRP,2024-06-27,2373,False,,Parameters reused,Successful,
+XRP,2024-06-28,2374,False,,Parameters reused,Successful,
+XRP,2024-06-29,2375,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-06-30,2376,False,,Parameters reused,Successful,
+XRP,2024-07-01,2377,False,,Parameters reused,Successful,
+XRP,2024-07-02,2378,False,,Parameters reused,Successful,
+XRP,2024-07-03,2379,False,,Parameters reused,Successful,
+XRP,2024-07-04,2380,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-07-05,2381,False,,Parameters reused,Successful,
+XRP,2024-07-06,2382,False,,Parameters reused,Successful,
+XRP,2024-07-07,2383,False,,Parameters reused,Successful,
+XRP,2024-07-08,2384,False,,Parameters reused,Successful,
+XRP,2024-07-09,2385,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-07-10,2386,False,,Parameters reused,Successful,
+XRP,2024-07-11,2387,False,,Parameters reused,Successful,
+XRP,2024-07-12,2388,False,,Parameters reused,Successful,
+XRP,2024-07-13,2389,False,,Parameters reused,Successful,
+XRP,2024-07-14,2390,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-07-15,2391,False,,Parameters reused,Successful,
+XRP,2024-07-16,2392,False,,Parameters reused,Successful,
+XRP,2024-07-17,2393,False,,Parameters reused,Successful,
+XRP,2024-07-18,2394,False,,Parameters reused,Successful,
+XRP,2024-07-19,2395,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-07-20,2396,False,,Parameters reused,Successful,
+XRP,2024-07-21,2397,False,,Parameters reused,Successful,
+XRP,2024-07-22,2398,False,,Parameters reused,Successful,
+XRP,2024-07-23,2399,False,,Parameters reused,Successful,
+XRP,2024-07-24,2400,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-07-25,2401,False,,Parameters reused,Successful,
+XRP,2024-07-26,2402,False,,Parameters reused,Successful,
+XRP,2024-07-27,2403,False,,Parameters reused,Successful,
+XRP,2024-07-28,2404,False,,Parameters reused,Successful,
+XRP,2024-07-29,2405,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-07-30,2406,False,,Parameters reused,Successful,
+XRP,2024-07-31,2407,False,,Parameters reused,Successful,
+XRP,2024-08-01,2408,False,,Parameters reused,Successful,
+XRP,2024-08-02,2409,False,,Parameters reused,Successful,
+XRP,2024-08-03,2410,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-08-04,2411,False,,Parameters reused,Successful,
+XRP,2024-08-05,2412,False,,Parameters reused,Successful,
+XRP,2024-08-06,2413,False,,Parameters reused,Successful,
+XRP,2024-08-07,2414,False,,Parameters reused,Successful,
+XRP,2024-08-08,2415,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-08-09,2416,False,,Parameters reused,Successful,
+XRP,2024-08-10,2417,False,,Parameters reused,Successful,
+XRP,2024-08-11,2418,False,,Parameters reused,Successful,
+XRP,2024-08-12,2419,False,,Parameters reused,Successful,
+XRP,2024-08-13,2420,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-08-14,2421,False,,Parameters reused,Successful,
+XRP,2024-08-15,2422,False,,Parameters reused,Successful,
+XRP,2024-08-16,2423,False,,Parameters reused,Successful,
+XRP,2024-08-17,2424,False,,Parameters reused,Successful,
+XRP,2024-08-18,2425,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-08-19,2426,False,,Parameters reused,Successful,
+XRP,2024-08-20,2427,False,,Parameters reused,Successful,
+XRP,2024-08-21,2428,False,,Parameters reused,Successful,
+XRP,2024-08-22,2429,False,,Parameters reused,Successful,
+XRP,2024-08-23,2430,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-08-24,2431,False,,Parameters reused,Successful,
+XRP,2024-08-25,2432,False,,Parameters reused,Successful,
+XRP,2024-08-26,2433,False,,Parameters reused,Successful,
+XRP,2024-08-27,2434,False,,Parameters reused,Successful,
+XRP,2024-08-28,2435,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-08-29,2436,False,,Parameters reused,Successful,
+XRP,2024-08-30,2437,False,,Parameters reused,Successful,
+XRP,2024-08-31,2438,False,,Parameters reused,Successful,
+XRP,2024-09-01,2439,False,,Parameters reused,Successful,
+XRP,2024-09-02,2440,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-09-03,2441,False,,Parameters reused,Successful,
+XRP,2024-09-04,2442,False,,Parameters reused,Successful,
+XRP,2024-09-05,2443,False,,Parameters reused,Successful,
+XRP,2024-09-06,2444,False,,Parameters reused,Successful,
+XRP,2024-09-07,2445,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-09-08,2446,False,,Parameters reused,Successful,
+XRP,2024-09-09,2447,False,,Parameters reused,Successful,
+XRP,2024-09-10,2448,False,,Parameters reused,Successful,
+XRP,2024-09-11,2449,False,,Parameters reused,Successful,
+XRP,2024-09-12,2450,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-09-13,2451,False,,Parameters reused,Successful,
+XRP,2024-09-14,2452,False,,Parameters reused,Successful,
+XRP,2024-09-15,2453,False,,Parameters reused,Successful,
+XRP,2024-09-16,2454,False,,Parameters reused,Successful,
+XRP,2024-09-17,2455,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-09-18,2456,False,,Parameters reused,Successful,
+XRP,2024-09-19,2457,False,,Parameters reused,Successful,
+XRP,2024-09-20,2458,False,,Parameters reused,Successful,
+XRP,2024-09-21,2459,False,,Parameters reused,Successful,
+XRP,2024-09-22,2460,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-09-23,2461,False,,Parameters reused,Successful,
+XRP,2024-09-24,2462,False,,Parameters reused,Successful,
+XRP,2024-09-25,2463,False,,Parameters reused,Successful,
+XRP,2024-09-26,2464,False,,Parameters reused,Successful,
+XRP,2024-09-27,2465,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-09-28,2466,False,,Parameters reused,Successful,
+XRP,2024-09-29,2467,False,,Parameters reused,Successful,
+XRP,2024-09-30,2468,False,,Parameters reused,Successful,
+XRP,2024-10-01,2469,False,,Parameters reused,Successful,
+XRP,2024-10-02,2470,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-10-03,2471,False,,Parameters reused,Successful,
+XRP,2024-10-04,2472,False,,Parameters reused,Successful,
+XRP,2024-10-05,2473,False,,Parameters reused,Successful,
+XRP,2024-10-06,2474,False,,Parameters reused,Successful,
+XRP,2024-10-07,2475,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-10-08,2476,False,,Parameters reused,Successful,
+XRP,2024-10-09,2477,False,,Parameters reused,Successful,
+XRP,2024-10-10,2478,False,,Parameters reused,Successful,
+XRP,2024-10-11,2479,False,,Parameters reused,Successful,
+XRP,2024-10-12,2480,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-10-13,2481,False,,Parameters reused,Successful,
+XRP,2024-10-14,2482,False,,Parameters reused,Successful,
+XRP,2024-10-15,2483,False,,Parameters reused,Successful,
+XRP,2024-10-16,2484,False,,Parameters reused,Successful,
+XRP,2024-10-17,2485,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-10-18,2486,False,,Parameters reused,Successful,
+XRP,2024-10-19,2487,False,,Parameters reused,Successful,
+XRP,2024-10-20,2488,False,,Parameters reused,Successful,
+XRP,2024-10-21,2489,False,,Parameters reused,Successful,
+XRP,2024-10-22,2490,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-10-23,2491,False,,Parameters reused,Successful,
+XRP,2024-10-24,2492,False,,Parameters reused,Successful,
+XRP,2024-10-25,2493,False,,Parameters reused,Successful,
+XRP,2024-10-26,2494,False,,Parameters reused,Successful,
+XRP,2024-10-27,2495,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-10-28,2496,False,,Parameters reused,Successful,
+XRP,2024-10-29,2497,False,,Parameters reused,Successful,
+XRP,2024-10-30,2498,False,,Parameters reused,Successful,
+XRP,2024-10-31,2499,False,,Parameters reused,Successful,
+XRP,2024-11-01,2500,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-11-02,2501,False,,Parameters reused,Successful,
+XRP,2024-11-03,2502,False,,Parameters reused,Successful,
+XRP,2024-11-04,2503,False,,Parameters reused,Successful,
+XRP,2024-11-05,2504,False,,Parameters reused,Successful,
+XRP,2024-11-06,2505,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-11-07,2506,False,,Parameters reused,Successful,
+XRP,2024-11-08,2507,False,,Parameters reused,Successful,
+XRP,2024-11-09,2508,False,,Parameters reused,Successful,
+XRP,2024-11-10,2509,False,,Parameters reused,Successful,
+XRP,2024-11-11,2510,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-11-12,2511,False,,Parameters reused,Successful,
+XRP,2024-11-13,2512,False,,Parameters reused,Successful,
+XRP,2024-11-14,2513,False,,Parameters reused,Successful,
+XRP,2024-11-15,2514,False,,Parameters reused,Successful,
+XRP,2024-11-16,2515,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-11-17,2516,False,,Parameters reused,Successful,
+XRP,2024-11-18,2517,False,,Parameters reused,Successful,
+XRP,2024-11-19,2518,False,,Parameters reused,Successful,
+XRP,2024-11-20,2519,False,,Parameters reused,Successful,
+XRP,2024-11-21,2520,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-11-22,2521,False,,Parameters reused,Successful,
+XRP,2024-11-23,2522,False,,Parameters reused,Successful,
+XRP,2024-11-24,2523,False,,Parameters reused,Successful,
+XRP,2024-11-25,2524,False,,Parameters reused,Successful,
+XRP,2024-11-26,2525,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-11-27,2526,False,,Parameters reused,Successful,
+XRP,2024-11-28,2527,False,,Parameters reused,Successful,
+XRP,2024-11-29,2528,False,,Parameters reused,Successful,
+XRP,2024-11-30,2529,False,,Parameters reused,Successful,
+XRP,2024-12-01,2530,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-12-02,2531,False,,Parameters reused,Successful,
+XRP,2024-12-03,2532,False,,Parameters reused,Successful,
+XRP,2024-12-04,2533,False,,Parameters reused,Successful,
+XRP,2024-12-05,2534,False,,Parameters reused,Successful,
+XRP,2024-12-06,2535,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-12-07,2536,False,,Parameters reused,Successful,
+XRP,2024-12-08,2537,False,,Parameters reused,Successful,
+XRP,2024-12-09,2538,False,,Parameters reused,Successful,
+XRP,2024-12-10,2539,False,,Parameters reused,Successful,
+XRP,2024-12-11,2540,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-12-12,2541,False,,Parameters reused,Successful,
+XRP,2024-12-13,2542,False,,Parameters reused,Successful,
+XRP,2024-12-14,2543,False,,Parameters reused,Successful,
+XRP,2024-12-15,2544,False,,Parameters reused,Successful,
+XRP,2024-12-16,2545,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-12-17,2546,False,,Parameters reused,Successful,
+XRP,2024-12-18,2547,False,,Parameters reused,Successful,
+XRP,2024-12-19,2548,False,,Parameters reused,Successful,
+XRP,2024-12-20,2549,False,,Parameters reused,Successful,
+XRP,2024-12-21,2550,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-12-22,2551,False,,Parameters reused,Successful,
+XRP,2024-12-23,2552,False,,Parameters reused,Successful,
+XRP,2024-12-24,2553,False,,Parameters reused,Successful,
+XRP,2024-12-25,2554,False,,Parameters reused,Successful,
+XRP,2024-12-26,2555,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2024-12-27,2556,False,,Parameters reused,Successful,
+XRP,2024-12-28,2557,False,,Parameters reused,Successful,
+XRP,2024-12-29,2558,False,,Parameters reused,Successful,
+XRP,2024-12-30,2559,False,,Parameters reused,Successful,
+XRP,2024-12-31,2560,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-01-01,2561,False,,Parameters reused,Successful,
+XRP,2025-01-02,2562,False,,Parameters reused,Successful,
+XRP,2025-01-03,2563,False,,Parameters reused,Successful,
+XRP,2025-01-04,2564,False,,Parameters reused,Successful,
+XRP,2025-01-05,2565,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-01-06,2566,False,,Parameters reused,Successful,
+XRP,2025-01-07,2567,False,,Parameters reused,Successful,
+XRP,2025-01-08,2568,False,,Parameters reused,Successful,
+XRP,2025-01-09,2569,False,,Parameters reused,Successful,
+XRP,2025-01-10,2570,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-01-11,2571,False,,Parameters reused,Successful,
+XRP,2025-01-12,2572,False,,Parameters reused,Successful,
+XRP,2025-01-13,2573,False,,Parameters reused,Successful,
+XRP,2025-01-14,2574,False,,Parameters reused,Successful,
+XRP,2025-01-15,2575,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-01-16,2576,False,,Parameters reused,Successful,
+XRP,2025-01-17,2577,False,,Parameters reused,Successful,
+XRP,2025-01-18,2578,False,,Parameters reused,Successful,
+XRP,2025-01-19,2579,False,,Parameters reused,Successful,
+XRP,2025-01-20,2580,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-01-21,2581,False,,Parameters reused,Successful,
+XRP,2025-01-22,2582,False,,Parameters reused,Successful,
+XRP,2025-01-23,2583,False,,Parameters reused,Successful,
+XRP,2025-01-24,2584,False,,Parameters reused,Successful,
+XRP,2025-01-25,2585,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-01-26,2586,False,,Parameters reused,Successful,
+XRP,2025-01-27,2587,False,,Parameters reused,Successful,
+XRP,2025-01-28,2588,False,,Parameters reused,Successful,
+XRP,2025-01-29,2589,False,,Parameters reused,Successful,
+XRP,2025-01-30,2590,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-01-31,2591,False,,Parameters reused,Successful,
+XRP,2025-02-01,2592,False,,Parameters reused,Successful,
+XRP,2025-02-02,2593,False,,Parameters reused,Successful,
+XRP,2025-02-03,2594,False,,Parameters reused,Successful,
+XRP,2025-02-04,2595,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-02-05,2596,False,,Parameters reused,Successful,
+XRP,2025-02-06,2597,False,,Parameters reused,Successful,
+XRP,2025-02-07,2598,False,,Parameters reused,Successful,
+XRP,2025-02-08,2599,False,,Parameters reused,Successful,
+XRP,2025-02-09,2600,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-02-10,2601,False,,Parameters reused,Successful,
+XRP,2025-02-11,2602,False,,Parameters reused,Successful,
+XRP,2025-02-12,2603,False,,Parameters reused,Successful,
+XRP,2025-02-13,2604,False,,Parameters reused,Successful,
+XRP,2025-02-14,2605,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-02-15,2606,False,,Parameters reused,Successful,
+XRP,2025-02-16,2607,False,,Parameters reused,Successful,
+XRP,2025-02-17,2608,False,,Parameters reused,Successful,
+XRP,2025-02-18,2609,False,,Parameters reused,Successful,
+XRP,2025-02-19,2610,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-02-20,2611,False,,Parameters reused,Successful,
+XRP,2025-02-21,2612,False,,Parameters reused,Successful,
+XRP,2025-02-22,2613,False,,Parameters reused,Successful,
+XRP,2025-02-23,2614,False,,Parameters reused,Successful,
+XRP,2025-02-24,2615,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-02-25,2616,False,,Parameters reused,Successful,
+XRP,2025-02-26,2617,False,,Parameters reused,Successful,
+XRP,2025-02-27,2618,False,,Parameters reused,Successful,
+XRP,2025-02-28,2619,False,,Parameters reused,Successful,
+XRP,2025-03-01,2620,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-03-02,2621,False,,Parameters reused,Successful,
+XRP,2025-03-03,2622,False,,Parameters reused,Successful,
+XRP,2025-03-04,2623,False,,Parameters reused,Successful,
+XRP,2025-03-05,2624,False,,Parameters reused,Successful,
+XRP,2025-03-06,2625,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-03-07,2626,False,,Parameters reused,Successful,
+XRP,2025-03-08,2627,False,,Parameters reused,Successful,
+XRP,2025-03-09,2628,False,,Parameters reused,Successful,
+XRP,2025-03-10,2629,False,,Parameters reused,Successful,
+XRP,2025-03-11,2630,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-03-12,2631,False,,Parameters reused,Successful,
+XRP,2025-03-13,2632,False,,Parameters reused,Successful,
+XRP,2025-03-14,2633,False,,Parameters reused,Successful,
+XRP,2025-03-15,2634,False,,Parameters reused,Successful,
+XRP,2025-03-16,2635,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-03-17,2636,False,,Parameters reused,Successful,
+XRP,2025-03-18,2637,False,,Parameters reused,Successful,
+XRP,2025-03-19,2638,False,,Parameters reused,Successful,
+XRP,2025-03-20,2639,False,,Parameters reused,Successful,
+XRP,2025-03-21,2640,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-03-22,2641,False,,Parameters reused,Successful,
+XRP,2025-03-23,2642,False,,Parameters reused,Successful,
+XRP,2025-03-24,2643,False,,Parameters reused,Successful,
+XRP,2025-03-25,2644,False,,Parameters reused,Successful,
+XRP,2025-03-26,2645,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-03-27,2646,False,,Parameters reused,Successful,
+XRP,2025-03-28,2647,False,,Parameters reused,Successful,
+XRP,2025-03-29,2648,False,,Parameters reused,Successful,
+XRP,2025-03-30,2649,False,,Parameters reused,Successful,
+XRP,2025-03-31,2650,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-04-01,2651,False,,Parameters reused,Successful,
+XRP,2025-04-02,2652,False,,Parameters reused,Successful,
+XRP,2025-04-03,2653,False,,Parameters reused,Successful,
+XRP,2025-04-04,2654,False,,Parameters reused,Successful,
+XRP,2025-04-05,2655,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-04-06,2656,False,,Parameters reused,Successful,
+XRP,2025-04-07,2657,False,,Parameters reused,Successful,
+XRP,2025-04-08,2658,False,,Parameters reused,Successful,
+XRP,2025-04-09,2659,False,,Parameters reused,Successful,
+XRP,2025-04-10,2660,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-04-11,2661,False,,Parameters reused,Successful,
+XRP,2025-04-12,2662,False,,Parameters reused,Successful,
+XRP,2025-04-13,2663,False,,Parameters reused,Successful,
+XRP,2025-04-14,2664,False,,Parameters reused,Successful,
+XRP,2025-04-15,2665,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-04-16,2666,False,,Parameters reused,Successful,
+XRP,2025-04-17,2667,False,,Parameters reused,Successful,
+XRP,2025-04-18,2668,False,,Parameters reused,Successful,
+XRP,2025-04-19,2669,False,,Parameters reused,Successful,
+XRP,2025-04-20,2670,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-04-21,2671,False,,Parameters reused,Successful,
+XRP,2025-04-22,2672,False,,Parameters reused,Successful,
+XRP,2025-04-23,2673,False,,Parameters reused,Successful,
+XRP,2025-04-24,2674,False,,Parameters reused,Successful,
+XRP,2025-04-25,2675,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-04-26,2676,False,,Parameters reused,Successful,
+XRP,2025-04-27,2677,False,,Parameters reused,Successful,
+XRP,2025-04-28,2678,False,,Parameters reused,Successful,
+XRP,2025-04-29,2679,False,,Parameters reused,Successful,
+XRP,2025-04-30,2680,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-05-01,2681,False,,Parameters reused,Successful,
+XRP,2025-05-02,2682,False,,Parameters reused,Successful,
+XRP,2025-05-03,2683,False,,Parameters reused,Successful,
+XRP,2025-05-04,2684,False,,Parameters reused,Successful,
+XRP,2025-05-05,2685,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-05-06,2686,False,,Parameters reused,Successful,
+XRP,2025-05-07,2687,False,,Parameters reused,Successful,
+XRP,2025-05-08,2688,False,,Parameters reused,Successful,
+XRP,2025-05-09,2689,False,,Parameters reused,Successful,
+XRP,2025-05-10,2690,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-05-11,2691,False,,Parameters reused,Successful,
+XRP,2025-05-12,2692,False,,Parameters reused,Successful,
+XRP,2025-05-13,2693,False,,Parameters reused,Successful,
+XRP,2025-05-14,2694,False,,Parameters reused,Successful,
+XRP,2025-05-15,2695,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-05-16,2696,False,,Parameters reused,Successful,
+XRP,2025-05-17,2697,False,,Parameters reused,Successful,
+XRP,2025-05-18,2698,False,,Parameters reused,Successful,
+XRP,2025-05-19,2699,False,,Parameters reused,Successful,
+XRP,2025-05-20,2700,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-05-21,2701,False,,Parameters reused,Successful,
+XRP,2025-05-22,2702,False,,Parameters reused,Successful,
+XRP,2025-05-23,2703,False,,Parameters reused,Successful,
+XRP,2025-05-24,2704,False,,Parameters reused,Successful,
+XRP,2025-05-25,2705,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-05-26,2706,False,,Parameters reused,Successful,
+XRP,2025-05-27,2707,False,,Parameters reused,Successful,
+XRP,2025-05-28,2708,False,,Parameters reused,Successful,
+XRP,2025-05-29,2709,False,,Parameters reused,Successful,
+XRP,2025-05-30,2710,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-05-31,2711,False,,Parameters reused,Successful,
+XRP,2025-06-01,2712,False,,Parameters reused,Successful,
+XRP,2025-06-02,2713,False,,Parameters reused,Successful,
+XRP,2025-06-03,2714,False,,Parameters reused,Successful,
+XRP,2025-06-04,2715,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-06-05,2716,False,,Parameters reused,Successful,
+XRP,2025-06-06,2717,False,,Parameters reused,Successful,
+XRP,2025-06-07,2718,False,,Parameters reused,Successful,
+XRP,2025-06-08,2719,False,,Parameters reused,Successful,
+XRP,2025-06-09,2720,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-06-10,2721,False,,Parameters reused,Successful,
+XRP,2025-06-11,2722,False,,Parameters reused,Successful,
+XRP,2025-06-12,2723,False,,Parameters reused,Successful,
+XRP,2025-06-13,2724,False,,Parameters reused,Successful,
+XRP,2025-06-14,2725,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-06-15,2726,False,,Parameters reused,Successful,
+XRP,2025-06-16,2727,False,,Parameters reused,Successful,
+XRP,2025-06-17,2728,False,,Parameters reused,Successful,
+XRP,2025-06-18,2729,False,,Parameters reused,Successful,
+XRP,2025-06-19,2730,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-06-20,2731,False,,Parameters reused,Successful,
+XRP,2025-06-21,2732,False,,Parameters reused,Successful,
+XRP,2025-06-22,2733,False,,Parameters reused,Successful,
+XRP,2025-06-23,2734,False,,Parameters reused,Successful,
+XRP,2025-06-24,2735,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-06-25,2736,False,,Parameters reused,Successful,
+XRP,2025-06-26,2737,False,,Parameters reused,Successful,
+XRP,2025-06-27,2738,False,,Parameters reused,Successful,
+XRP,2025-06-28,2739,False,,Parameters reused,Successful,
+XRP,2025-06-29,2740,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-06-30,2741,False,,Parameters reused,Successful,
+XRP,2025-07-01,2742,False,,Parameters reused,Successful,
+XRP,2025-07-02,2743,False,,Parameters reused,Successful,
+XRP,2025-07-03,2744,False,,Parameters reused,Successful,
+XRP,2025-07-04,2745,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-07-05,2746,False,,Parameters reused,Successful,
+XRP,2025-07-06,2747,False,,Parameters reused,Successful,
+XRP,2025-07-07,2748,False,,Parameters reused,Successful,
+XRP,2025-07-08,2749,False,,Parameters reused,Successful,
+XRP,2025-07-09,2750,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-07-10,2751,False,,Parameters reused,Successful,
+XRP,2025-07-11,2752,False,,Parameters reused,Successful,
+XRP,2025-07-12,2753,False,,Parameters reused,Successful,
+XRP,2025-07-13,2754,False,,Parameters reused,Successful,
+XRP,2025-07-14,2755,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-07-15,2756,False,,Parameters reused,Successful,
+XRP,2025-07-16,2757,False,,Parameters reused,Successful,
+XRP,2025-07-17,2758,False,,Parameters reused,Successful,
+XRP,2025-07-18,2759,False,,Parameters reused,Successful,
+XRP,2025-07-19,2760,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-07-20,2761,False,,Parameters reused,Successful,
+XRP,2025-07-21,2762,False,,Parameters reused,Successful,
+XRP,2025-07-22,2763,False,,Parameters reused,Successful,
+XRP,2025-07-23,2764,False,,Parameters reused,Successful,
+XRP,2025-07-24,2765,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-07-25,2766,False,,Parameters reused,Successful,
+XRP,2025-07-26,2767,False,,Parameters reused,Successful,
+XRP,2025-07-27,2768,False,,Parameters reused,Successful,
+XRP,2025-07-28,2769,False,,Parameters reused,Successful,
+XRP,2025-07-29,2770,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-07-30,2771,False,,Parameters reused,Successful,
+XRP,2025-07-31,2772,False,,Parameters reused,Successful,
+XRP,2025-08-01,2773,False,,Parameters reused,Successful,
+XRP,2025-08-02,2774,False,,Parameters reused,Successful,
+XRP,2025-08-03,2775,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-08-04,2776,False,,Parameters reused,Successful,
+XRP,2025-08-05,2777,False,,Parameters reused,Successful,
+XRP,2025-08-06,2778,False,,Parameters reused,Successful,
+XRP,2025-08-07,2779,False,,Parameters reused,Successful,
+XRP,2025-08-08,2780,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-08-09,2781,False,,Parameters reused,Successful,
+XRP,2025-08-10,2782,False,,Parameters reused,Successful,
+XRP,2025-08-11,2783,False,,Parameters reused,Successful,
+XRP,2025-08-12,2784,False,,Parameters reused,Successful,
+XRP,2025-08-13,2785,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-08-14,2786,False,,Parameters reused,Successful,
+XRP,2025-08-15,2787,False,,Parameters reused,Successful,
+XRP,2025-08-16,2788,False,,Parameters reused,Successful,
+XRP,2025-08-17,2789,False,,Parameters reused,Successful,
+XRP,2025-08-18,2790,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-08-19,2791,False,,Parameters reused,Successful,
+XRP,2025-08-20,2792,False,,Parameters reused,Successful,
+XRP,2025-08-21,2793,False,,Parameters reused,Successful,
+XRP,2025-08-22,2794,False,,Parameters reused,Successful,
+XRP,2025-08-23,2795,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-08-24,2796,False,,Parameters reused,Successful,
+XRP,2025-08-25,2797,False,,Parameters reused,Successful,
+XRP,2025-08-26,2798,False,,Parameters reused,Successful,
+XRP,2025-08-27,2799,False,,Parameters reused,Successful,
+XRP,2025-08-28,2800,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-08-29,2801,False,,Parameters reused,Successful,
+XRP,2025-08-30,2802,False,,Parameters reused,Successful,
+XRP,2025-08-31,2803,False,,Parameters reused,Successful,
+XRP,2025-09-01,2804,False,,Parameters reused,Successful,
+XRP,2025-09-02,2805,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-09-03,2806,False,,Parameters reused,Successful,
+XRP,2025-09-04,2807,False,,Parameters reused,Successful,
+XRP,2025-09-05,2808,False,,Parameters reused,Successful,
+XRP,2025-09-06,2809,False,,Parameters reused,Successful,
+XRP,2025-09-07,2810,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-09-08,2811,False,,Parameters reused,Successful,
+XRP,2025-09-09,2812,False,,Parameters reused,Successful,
+XRP,2025-09-10,2813,False,,Parameters reused,Successful,
+XRP,2025-09-11,2814,False,,Parameters reused,Successful,
+XRP,2025-09-12,2815,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-09-13,2816,False,,Parameters reused,Successful,
+XRP,2025-09-14,2817,False,,Parameters reused,Successful,
+XRP,2025-09-15,2818,False,,Parameters reused,Successful,
+XRP,2025-09-16,2819,False,,Parameters reused,Successful,
+XRP,2025-09-17,2820,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-09-18,2821,False,,Parameters reused,Successful,
+XRP,2025-09-19,2822,False,,Parameters reused,Successful,
+XRP,2025-09-20,2823,False,,Parameters reused,Successful,
+XRP,2025-09-21,2824,False,,Parameters reused,Successful,
+XRP,2025-09-22,2825,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-09-23,2826,False,,Parameters reused,Successful,
+XRP,2025-09-24,2827,False,,Parameters reused,Successful,
+XRP,2025-09-25,2828,False,,Parameters reused,Successful,
+XRP,2025-09-26,2829,False,,Parameters reused,Successful,
+XRP,2025-09-27,2830,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-09-28,2831,False,,Parameters reused,Successful,
+XRP,2025-09-29,2832,False,,Parameters reused,Successful,
+XRP,2025-09-30,2833,False,,Parameters reused,Successful,
+XRP,2025-10-01,2834,False,,Parameters reused,Successful,
+XRP,2025-10-02,2835,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-10-03,2836,False,,Parameters reused,Successful,
+XRP,2025-10-04,2837,False,,Parameters reused,Successful,
+XRP,2025-10-05,2838,False,,Parameters reused,Successful,
+XRP,2025-10-06,2839,False,,Parameters reused,Successful,
+XRP,2025-10-07,2840,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-10-08,2841,False,,Parameters reused,Successful,
+XRP,2025-10-09,2842,False,,Parameters reused,Successful,
+XRP,2025-10-10,2843,False,,Parameters reused,Successful,
+XRP,2025-10-11,2844,False,,Parameters reused,Successful,
+XRP,2025-10-12,2845,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-10-13,2846,False,,Parameters reused,Successful,
+XRP,2025-10-14,2847,False,,Parameters reused,Successful,
+XRP,2025-10-15,2848,False,,Parameters reused,Successful,
+XRP,2025-10-16,2849,False,,Parameters reused,Successful,
+XRP,2025-10-17,2850,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-10-18,2851,False,,Parameters reused,Successful,
+XRP,2025-10-19,2852,False,,Parameters reused,Successful,
+XRP,2025-10-20,2853,False,,Parameters reused,Successful,
+XRP,2025-10-21,2854,False,,Parameters reused,Successful,
+XRP,2025-10-22,2855,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-10-23,2856,False,,Parameters reused,Successful,
+XRP,2025-10-24,2857,False,,Parameters reused,Successful,
+XRP,2025-10-25,2858,False,,Parameters reused,Successful,
+XRP,2025-10-26,2859,False,,Parameters reused,Successful,
+XRP,2025-10-27,2860,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-10-28,2861,False,,Parameters reused,Successful,
+XRP,2025-10-29,2862,False,,Parameters reused,Successful,
+XRP,2025-10-30,2863,False,,Parameters reused,Successful,
+XRP,2025-10-31,2864,False,,Parameters reused,Successful,
+XRP,2025-11-01,2865,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-11-02,2866,False,,Parameters reused,Successful,
+XRP,2025-11-03,2867,False,,Parameters reused,Successful,
+XRP,2025-11-04,2868,False,,Parameters reused,Successful,
+XRP,2025-11-05,2869,False,,Parameters reused,Successful,
+XRP,2025-11-06,2870,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-11-07,2871,False,,Parameters reused,Successful,
+XRP,2025-11-08,2872,False,,Parameters reused,Successful,
+XRP,2025-11-09,2873,False,,Parameters reused,Successful,
+XRP,2025-11-10,2874,False,,Parameters reused,Successful,
+XRP,2025-11-11,2875,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-11-12,2876,False,,Parameters reused,Successful,
+XRP,2025-11-13,2877,False,,Parameters reused,Successful,
+XRP,2025-11-14,2878,False,,Parameters reused,Successful,
+XRP,2025-11-15,2879,False,,Parameters reused,Successful,
+XRP,2025-11-16,2880,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-11-17,2881,False,,Parameters reused,Successful,
+XRP,2025-11-18,2882,False,,Parameters reused,Successful,
+XRP,2025-11-19,2883,False,,Parameters reused,Successful,
+XRP,2025-11-20,2884,False,,Parameters reused,Successful,
+XRP,2025-11-21,2885,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-11-22,2886,False,,Parameters reused,Successful,
+XRP,2025-11-23,2887,False,,Parameters reused,Successful,
+XRP,2025-11-24,2888,False,,Parameters reused,Successful,
+XRP,2025-11-25,2889,False,,Parameters reused,Successful,
+XRP,2025-11-26,2890,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-11-27,2891,False,,Parameters reused,Successful,
+XRP,2025-11-28,2892,False,,Parameters reused,Successful,
+XRP,2025-11-29,2893,False,,Parameters reused,Successful,
+XRP,2025-11-30,2894,False,,Parameters reused,Successful,
+XRP,2025-12-01,2895,True,0.0,Converged,Successful,Optimization terminated successfully
+XRP,2025-12-02,2896,False,,Parameters reused,Successful,
+XRP,2025-12-03,2897,False,,Parameters reused,Successful,
+XRP,2025-12-04,2898,False,,Parameters reused,Successful,
+XRP,2025-12-05,2899,False,,Parameters reused,Successful,
+XRP,2025-12-06,2900,True,0.0,Converged,Successful,Optimization terminated successfully

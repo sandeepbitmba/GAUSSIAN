@@ -1,0 +1,47 @@
+{
+  "run_timestamp_utc": "2026-12-05T07:58:18.673336+00:00",
+  "assets": [
+    "BTC",
+    "ETH",
+    "BNB",
+    "XRP"
+  ],
+  "horizon_primary": 5,
+  "train_fraction": 0.8,
+  "features": [
+    "Lag_1",
+    "Lag_2",
+    "Lag_3",
+    "Lag_5",
+    "Mean_7",
+    "Mean_14",
+    "Mean_30",
+    "Volatility_7",
+    "Volatility_14",
+    "Volatility_30",
+    "Skewness_30",
+    "Excess_Kurtosis_30",
+    "SMA_Ratio_20",
+    "SMA_Ratio_50",
+    "EMA_Ratio_20",
+    "EMA_Ratio_50",
+    "Volume_Change",
+    "Volume_MA20_Change"
+  ],
+  "econometric_models": [
+    "GARCH",
+    "EGARCH",
+    "GJR-GARCH",
+    "APARCH"
+  ],
+  "econometric_refit_every": 5,
+  "bootstrap_repetitions_paired": 2000,
+  "bootstrap_block_length": 5,
+  "python_note": "Record the Colab runtime hardware manually before submission.",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.16.3"
+  }
+}

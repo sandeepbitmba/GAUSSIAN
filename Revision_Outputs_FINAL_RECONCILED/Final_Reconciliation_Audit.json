@@ -1,0 +1,26 @@
+{
+  "ML_rows_expected": 24,
+  "ML_rows_observed": 24,
+  "ML_models": [
+    "LSTM",
+    "LightGBM",
+    "Logistic Regression",
+    "Random Forest",
+    "Tuned XGBoost",
+    "XGBoost"
+  ],
+  "ARCH_rows_expected": 16,
+  "ARCH_rows_observed": 16,
+  "ARCH_valid_N_min": 581,
+  "ARCH_models": [
+    "APARCH",
+    "EGARCH",
+    "GARCH",
+    "GJR-GARCH"
+  ],
+  "Paired_comparisons": 240,
+  "Bootstrap_repetitions": 2000,
+  "Block_length": 5,
+  "All_arch_forecasts_valid": true,
+  "Note": "ML classification metrics and ARCH volatility-loss metrics are intentionally separate."
+}

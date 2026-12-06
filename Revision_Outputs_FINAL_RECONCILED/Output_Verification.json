@@ -1,0 +1,23 @@
+{
+  "ML_classification_rows": 16,
+  "ARCH_rows": 16,
+  "Paired_comparison_rows": 96,
+  "Robustness_rows": 36,
+  "Robustness_expected_rows": 36,
+  "Robustness_status_counts": {
+    "COMPLETED": 33,
+    "SKIPPED": 3
+  },
+  "All_ARCH_models_present": [
+    "APARCH",
+    "EGARCH",
+    "GARCH",
+    "GJR-GARCH"
+  ],
+  "All_assets_present": [
+    "BNB",
+    "BTC",
+    "ETH",
+    "XRP"
+  ]
+}
